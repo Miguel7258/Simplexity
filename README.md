@@ -14,7 +14,7 @@
   <a href="https://miguel7258.github.io/Simplexity/">Site</a> •
   <img src="https://img.shields.io/badge/estado-em%20desenvolvimento-orange?style=flat-square" alt="Em desenvolvimento" />
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?style=flat-square" alt="Windows 10 e 11" />
-  <img src="https://img.shields.io/badge/licença-MIT-green?style=flat-square" alt="Licença MIT" />
+  <img src="https://img.shields.io/badge/licença-GPL--3.0-green?style=flat-square" alt="Licença GPL-3.0 ou posterior" />
 </p>
 
 ---
@@ -23,7 +23,7 @@
 
 O Simplexity é uma aplicação para Windows que corre modelos de linguagem abertos (formato GGUF, via `llama.cpp`) diretamente no teu computador e os usa como **agente**: em vez de só responder, faz a tarefa e confirma o resultado.
 
-A ideia é dar a qualquer pessoa uma IA capaz de ajudar no dia a dia do PC, sem internet obrigatória, sem enviar dados para servidores e sem pagar subscrições, mesmo num computador com uma GPU de 8 GB. Funciona com modelos pequenos (4B a 9B) e também com modelos MoE grandes, como a Gemma 4 26B ou o Qwen3.6 35B.
+A ideia é dar a qualquer pessoa uma IA capaz de ajudar no dia a dia do PC, sem internet obrigatória, sem enviar dados para servidores e sem pagar subscrições, mesmo num computador com uma GPU de 8 GB. Funciona com modelos pequenos (4B a 9B) e também com modelos MoE grandes, como a Gemma 4 26B ou o Qwen 4 35B.
 
 Exemplos do que lhe podes pedir:
 
@@ -52,18 +52,22 @@ O Simplexity está em desenvolvimento ativo e **ainda não tem uma versão públ
 | :--- | :--- | :--- |
 | **Sistema** | Windows 10 / 11, 64 bits | Windows 11, 64 bits |
 | **Processador** | x64 com 4 núcleos | 6 núcleos ou mais |
-| **Memória RAM** | 8 GB (modelos de 4B, só CPU) | 16 GB (32 GB para MoE de 26B–35B) |
-| **GPU** | Opcional | NVIDIA com 8 GB de VRAM (ex.: RTX 3060/4060/5050) |
+| **Memória RAM** | 16 GB, ou 8 GB com uma placa gráfica de 8 GB | 32 GB |
+| **GPU** | Opcional | NVIDIA com 8 GB de VRAM (testado numa RTX 5050) |
 | **Disco** | 10 GB livres (programa + 1 modelo) | SSD NVMe |
+
+> **Ainda não testado:** as placas AMD Radeon, Intel Arc e NVIDIA antigas (GTX 10 ou anterior) usam Vulkan. Está preparado, mas não temos essas placas para experimentar. Se tens uma, conta-nos como correu na [página de sugestões](https://miguel7258.github.io/Simplexity/#sugestoes).
+
+Não sabes se o teu PC aguenta? [Vê no site](https://miguel7258.github.io/Simplexity/#pc).
 
 ## Tecnologias
 
 - **Aplicação:** [Tauri v2](https://tauri.app/) (Rust), React, TypeScript, Tailwind CSS
 - **Backend local:** Python 3.11, FastAPI
-- **Inferência:** [llama.cpp](https://github.com/ggml-org/llama.cpp) (`llama-server`), com CPU, NVIDIA CUDA e Intel Arc (SYCL)
+- **Inferência:** [llama.cpp](https://github.com/ggml-org/llama.cpp) (`llama-server`), com CPU, NVIDIA CUDA e Vulkan
 
 ## Licença
 
-Distribuído sob a licença MIT. Consulta o ficheiro [`LICENSE`](LICENSE).
+Software livre, sob a GNU General Public License, versão 3 ou posterior (GPL-3.0-or-later). Consulta o ficheiro [`LICENSE`](LICENSE).
 
 Desenvolvido por **Miguel**.
