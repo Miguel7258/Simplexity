@@ -1630,14 +1630,14 @@
        TAB 3: TRANSFERIR
        ========================================================================= */
     .dl-grid {
-      max-width: 68rem;
+      max-width: 52rem;
       margin: 0 auto 1.25rem;
       display: grid;
       grid-template-columns: 1fr;
       gap: 1.25rem;
     }
-    @media (min-width: 900px) {
-      .dl-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    @media (min-width: 720px) {
+      .dl-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
     .dl-card {
       padding: 1.65rem;
@@ -1649,7 +1649,6 @@
     }
     .dl-card.installer { border-top-color: var(--accent-cyan); }
     .dl-card.portable { border-top-color: var(--accent-violet); }
-    .dl-card.offline { border-top-color: var(--accent-emerald); }
     .dl-card .btn { white-space: normal; text-align: center; }
     .dl-meta { overflow-wrap: anywhere; }
     .dl-card-head {
@@ -2081,7 +2080,7 @@
           <article class="glass-card glass-card-hover cap">
             <span class="cap-icon cyan"><svg class="ico ico-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10v1a7 7 0 0 0 14 0v-1M12 18v4"/></svg></span>
             <h3 data-i18n="c_voice_t">Voz e ditado no PC</h3>
-            <p data-i18n="c_voice_d">Ditado em 10 línguas e voz de origem em 9. O chinês instala-se com um botão.</p>
+            <p data-i18n="c_voice_d">Ditado em 10 línguas e voz em 9. Vêm no portátil; no instalador, com um botão nas Definições (cerca de 1,3 GB, com internet). As vozes Piper, chinês incluído, têm outro botão (cerca de 830 MB).</p>
             <div class="cap-chips"><span class="tag">PT</span><span class="tag">EN</span><span class="tag">ES</span><span class="tag">FR</span><span class="tag">DE</span><span class="tag">IT</span><span class="tag">JA</span><span class="tag">KO</span><span class="tag">中</span></div>
           </article>
           <article class="glass-card glass-card-hover cap">
@@ -2168,7 +2167,7 @@
             <div>
               <span class="step-num badge-cyan">01</span>
               <h3 class="bento-title" data-i18n="step_1_title">1. Transferir o Simplexity</h3>
-              <p class="bento-desc" data-i18n="step_1_desc">Escolhe o instalador (sem IA), o portátil (com IA) ou, para instalar sem internet, o instalador mais o pacote offline.</p>
+              <p class="bento-desc" data-i18n="step_1_desc">Escolhe o instalador, que descarrega o resto dentro do programa, ou o portátil, que já traz uma IA.</p>
             </div>
             <button type="button" class="step-foot" data-switch-tab="transferir">
               <span data-i18n="step_1_link">Ver opções de transferência</span> →
@@ -2220,11 +2219,11 @@
         <div class="faq-list">
           <details class="faq-item" id="faq-internet">
             <summary data-i18n="faq_1_q">Preciso de internet, conta ou subscrição?</summary>
-            <div class="faq-answer"><p data-i18n="faq_1_a">Não. Depois de teres o programa e um modelo .gguf no disco, tudo funciona offline, sem contas, sem chaves API e sem subscrições. A internet só é usada se decidires descarregar modelos ou ativar pesquisa web opcional.</p></div>
+            <div class="faq-answer"><p data-i18n="faq_1_a">Não precisas de conta nem de subscrição. O portátil funciona logo sem internet. No instalador, precisas dela para descarregar a IA, a voz, o ditado e a pesquisa nos documentos. Depois, funciona offline.</p></div>
           </details>
           <details class="faq-item" id="faq-offline">
             <summary data-i18n="faq_off_q">Funciona 100% sem internet?</summary>
-            <div class="faq-answer"><p data-i18n="faq_off_a">Sim. Com o portátil, ou com o instalador mais o pacote offline, não precisas de internet no dia a dia. A rede só é usada no que pedires: pesquisa na Web, descarregar modelos ou procurar atualizações.</p></div>
+            <div class="faq-answer"><p data-i18n="faq_off_a">Sim. O portátil já vem pronto. No instalador, descarrega primeiro a IA, a voz, o ditado e a pesquisa. Depois, a rede só é usada no que pedires: pesquisa na Web, descarregar modelos ou vozes, ou procurar atualizações.</p></div>
           </details>
           <details class="faq-item" id="faq-conversas">
             <summary data-i18n="faq_priv_q">Para onde vão as minhas conversas?</summary>
@@ -2247,8 +2246,8 @@
             <div class="faq-answer"><p data-i18n="faq_2_a">Modelos de 4B a 9B (como o Gemma 4 E4B) cabem numa placa de 8 GB. Com 32 GB de RAM, modelos MoE maiores (26B a 35B) também funcionam, repartidos entre a placa e a RAM, mais devagar.</p></div>
           </details>
           <details class="faq-item" id="faq-pacotes">
-            <summary data-i18n="faq_4_q">Instalador, portátil ou pacote offline?</summary>
-            <div class="faq-answer"><p data-i18n="faq_4_a">O instalador (.exe) é o mais pequeno e não traz IA: escolhes uma dentro do programa. O portátil (.zip) não precisa de instalação e traz o Gemma 4 E4B e 26B, voz e ditado. O pacote offline tem as mesmas IAs, voz e dicionários: põe-no na pasta do instalador, que o extrai, e instalas sem internet. Cada um dos dois pacotes ocupa cerca de 25 GB.</p></div>
+            <summary data-i18n="faq_4_q">Instalador ou portátil?</summary>
+            <div class="faq-answer"><p data-i18n="faq_4_a">O instalador (.exe, cerca de 1,1 GB) traz só o programa: a IA, a voz, o ditado e a pesquisa nos documentos descarregam-se dentro dele, com internet. O portátil (.zip, cerca de 3,7 GB) é só extrair e usar: já traz a LFM3-1.7B, que só trata texto, a voz, o ditado e a pesquisa. Nos dois, a E4B, a 26B e outras IAs descarregam-se dentro do programa.</p></div>
           </details>
           <details class="faq-item" id="faq-seguranca">
             <summary data-i18n="faq_3_q">O assistente pode apagar ficheiros ou alterar o Windows sem perguntar?</summary>
@@ -2269,7 +2268,7 @@
       <div class="cta-banner">
         <div>
           <h3 data-i18n="cta_title">Queres uma IA que trabalha no teu PC, sem subscrições?</h3>
-          <p data-i18n="cta_desc">A primeira versão pública (v0.1.1) está em preparação: instalador, versão portátil e pacote offline.</p>
+          <p data-i18n="cta_desc">A primeira versão pública (v0.1.1) está em preparação: instalador e versão portátil.</p>
         </div>
         <div class="cta-actions">
           <button type="button" class="btn btn-primary" data-switch-tab="transferir" data-i18n="btn_hero_app">Ver Transferências</button>
@@ -2446,10 +2445,10 @@
               <svg class="ico ico-lg" style="color:var(--accent-cyan);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5M12 22V12"/></svg>
             </div>
             <h3 data-i18n="dl_installer_title">Instalador Windows (.exe)</h3>
-            <p data-i18n="dl_installer_desc">Instala com atalhos no Ambiente de Trabalho e no menu Iniciar. Não traz nenhuma IA: escolhes e descarregas a que quiseres dentro do programa.</p>
+            <p data-i18n="dl_installer_desc">Só o programa, com atalhos no Ambiente de Trabalho e no menu Iniciar. A IA e o resto descarregam-se dentro dele, com internet. Cerca de 1,1 GB.</p>
             <ul class="check-list">
               <li><svg class="ico ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="dl_inst_1">Processador, NVIDIA (CUDA) e Vulkan</span></li>
-              <li><svg class="ico ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="dl_inst_2">Sem IA incluída</span></li>
+              <li><svg class="ico ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="dl_inst_2">Voz, ditado e pesquisa: um botão nas Definições (cerca de 1,3 GB)</span></li>
               <li><svg class="ico ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="dl_inst_3">Desinstalação limpa e sem telemetria</span></li>
             </ul>
           </div>
@@ -2465,15 +2464,15 @@
         <div class="glass-card dl-card portable">
           <div>
             <div class="dl-card-head">
-              <span class="badge badge-violet" data-i18n="dl_portable">PORTÁTIL • COM IA</span>
+              <span class="badge badge-violet" data-i18n="dl_portable">PORTÁTIL • COM IA, SEM INTERNET</span>
               <svg class="ico ico-lg" style="color:var(--accent-violet);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="5" rx="2"/><path d="M4 9v9a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9"/><path d="M10 13h4"/></svg>
             </div>
             <h3 data-i18n="dl_portable_title">Versão Portátil (.zip)</h3>
-            <p data-i18n="dl_portable_desc">Extrai e usa, sem instalar. Já traz duas IAs, Gemma 4 E4B e 26B, voz e ditado. Cerca de 25 GB.</p>
+            <p data-i18n="dl_portable_desc">Extrai e usa, sem instalar. Já traz IA, voz, ditado e pesquisa nos documentos. Funciona sem internet. Cerca de 3,7 GB.</p>
             <ul class="check-list">
-              <li><svg class="ico ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="dl_port_1">Gemma 4 E4B e 26B prontas a usar</span></li>
-              <li><svg class="ico ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="dl_port_2">Sem instalação</span></li>
-              <li><svg class="ico ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="dl_port_3">Voz e ditado incluídos</span></li>
+              <li><svg class="ico ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="dl_port_1">LFM3-1.7B: só texto, não vê imagens</span></li>
+              <li><svg class="ico ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="dl_port_2">Voz, ditado e pesquisa nos documentos</span></li>
+              <li><svg class="ico ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="dl_port_3">Outras IAs descarregam-se no programa</span></li>
             </ul>
           </div>
           <div>
@@ -2481,29 +2480,7 @@
               <svg class="ico ico-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
               <span id="dlPortableLabel" data-i18n="btn_dl_portable">Disponível em breve</span>
             </a>
-            <div id="dlPortableMeta" class="dl-meta">Simplexity_v0.1.1_Portable.zip</div>
-          </div>
-        </div>
-        <div class="glass-card dl-card offline">
-          <div>
-            <div class="dl-card-head">
-              <span class="badge badge-emerald" data-i18n="dl_offline">SEM INTERNET</span>
-              <svg class="ico ico-lg" style="color:var(--accent-emerald);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m2 2 20 20M8.5 16.4a5 5 0 0 1 7 0M2 8.8a15 15 0 0 1 4.2-2.6M10.7 5a15 15 0 0 1 11.3 3.8M5 12.9a10 10 0 0 1 5.2-2.7M16.8 11.6a10 10 0 0 1 2.2 1.3M12 20h.01"/></svg>
-            </div>
-            <h3 data-i18n="dl_offline_title">Pacote offline (.zip)</h3>
-            <p data-i18n="dl_offline_desc">Para instalar sem internet. Põe-no na mesma pasta do instalador, que o extrai. Cerca de 25 GB.</p>
-            <ul class="check-list">
-              <li><svg class="ico ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="dl_off_1">As mesmas duas IAs</span></li>
-              <li><svg class="ico ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="dl_off_2">Voz, ditado e dicionários</span></li>
-              <li><svg class="ico ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="dl_off_3">Usa-se junto do instalador (.exe)</span></li>
-            </ul>
-          </div>
-          <div>
-            <a id="dlOfflineBtn" href="https://github.com/Miguel7258/Simplexity/releases" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="width:100%;" aria-disabled="true">
-              <svg class="ico ico-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-              <span id="dlOfflineLabel" data-i18n="btn_dl_offline">Disponível em breve</span>
-            </a>
-            <div id="dlOfflineMeta" class="dl-meta">Simplexity_v0.1.1_Offline.zip</div>
+            <div id="dlPortableMeta" class="dl-meta">Simplexity_v0.1.1_Portable_IA.zip</div>
           </div>
         </div>
       </div>
@@ -2526,7 +2503,7 @@
             <div>
               <span class="step-num badge-cyan">01</span>
               <h4 class="bento-title" data-i18n="step_1_title">1. Transferir o Simplexity</h4>
-              <p class="bento-desc" data-i18n="step_1_desc">Escolhe o instalador (sem IA), o portátil (com IA) ou, para instalar sem internet, o instalador mais o pacote offline.</p>
+              <p class="bento-desc" data-i18n="step_1_desc">Escolhe o instalador, que descarrega o resto dentro do programa, ou o portátil, que já traz uma IA.</p>
             </div>
           </div>
           <div class="glass-card step-card">
@@ -2559,8 +2536,8 @@
               <li data-i18n="req_min_1">Windows 10 / 11 (64-bit)</li>
               <li data-i18n="req_min_2">CPU x64 com 4 núcleos</li>
               <li data-i18n="req_min_3">16 GB de RAM, ou 8 GB com uma placa gráfica de 8 GB</li>
-              <li data-i18n="req_min_4">10 GB livres (instalador e uma IA pequena)</li>
-              <li data-i18n="req_min_5">60 GB livres para os pacotes completos</li>
+              <li data-i18n="req_min_4">Cerca de 5 GB livres para começar</li>
+              <li data-i18n="req_min_5">Cada IA maior precisa de mais espaço</li>
             </ul>
           </div>
           <div class="req-box rec">
@@ -2708,7 +2685,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         start_title: "Como Começar com o Simplexity",
         start_desc: "Sem contas na nuvem, sem comandos complicados no terminal. Pronto em poucos minutos.",
         step_1_title: "1. Transferir o Simplexity",
-        step_1_desc: "Escolhe o instalador (sem IA), o portátil (com IA) ou, para instalar sem internet, o instalador mais o pacote offline.",
+        step_1_desc: "Escolhe o instalador, que descarrega o resto dentro do programa, ou o portátil, que já traz uma IA.",
         step_1_link: "Ver opções de transferência",
         step_2_title: "2. Escolher um Modelo .GGUF",
         step_2_desc: "Descarrega modelos abertos diretamente do explorador Hugging Face (como Qwen, Gemma ou Ornith) ou usa ficheiros que já tenhas.",
@@ -2722,19 +2699,19 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         faq_badge: "PERGUNTAS FREQUENTES",
         faq_title: "Dúvidas comuns",
         faq_1_q: "Preciso de internet, conta ou subscrição?",
-        faq_1_a: "Não. Depois de teres o programa e um modelo .gguf no disco, tudo funciona offline, sem contas, sem chaves API e sem subscrições. A internet só é usada se decidires descarregar modelos ou ativar pesquisa web opcional.",
+        faq_1_a: "Não precisas de conta nem de subscrição. O portátil funciona logo sem internet. No instalador, precisas dela para descarregar a IA, a voz, o ditado e a pesquisa nos documentos. Depois, funciona offline.",
         faq_2_q: "O que consigo correr numa GPU de 8 GB?",
         faq_2_a: "Modelos de 4B a 9B (como o Gemma 4 E4B) cabem numa placa de 8 GB. Com 32 GB de RAM, modelos MoE maiores (26B a 35B) também funcionam, repartidos entre a placa e a RAM, mais devagar.",
         faq_3_q: "O assistente pode apagar ficheiros ou alterar o Windows sem perguntar?",
         faq_3_a: "Não. O trabalho de ficheiros fica restrito às pastas de projeto que autorizas. Leituras simples de diagnóstico correm diretamente; alterações ao sistema, comandos sensíveis e pontes para apps externas exigem aprovação explícita.",
-        faq_4_q: "Instalador, portátil ou pacote offline?",
-        faq_4_a: "O instalador (.exe) é o mais pequeno e não traz IA: escolhes uma dentro do programa. O portátil (.zip) não precisa de instalação e traz o Gemma 4 E4B e 26B, voz e ditado. O pacote offline tem as mesmas IAs, voz e dicionários: põe-no na pasta do instalador, que o extrai, e instalas sem internet. Cada um dos dois pacotes ocupa cerca de 25 GB.",
+        faq_4_q: "Instalador ou portátil?",
+        faq_4_a: "O instalador (.exe, cerca de 1,1 GB) traz só o programa: a IA, a voz, o ditado e a pesquisa nos documentos descarregam-se dentro dele, com internet. O portátil (.zip, cerca de 3,7 GB) é só extrair e usar: já traz a LFM3-1.7B, que só trata texto, a voz, o ditado e a pesquisa. Nos dois, a E4B, a 26B e outras IAs descarregam-se dentro do programa.",
         faq_5_q: "Que placas gráficas funcionam?",
         faq_5_a: "NVIDIA com CUDA: testada, numa RTX 5050 de 8 GB. AMD Radeon, Intel Arc e NVIDIA antigas (GTX 10 e anteriores): usam Vulkan. Sem placa dedicada, corre no processador, Intel ou AMD.",
         faq_6_q: "Quando fica disponível a primeira versão pública?",
         faq_6_a: "A primeira versão pública (v0.1.1) está em preparação. Assim que for publicada no GitHub Releases, o separador Transferir deteta-a automaticamente e disponibiliza os botões diretos de download.",
         cta_title: "Queres uma IA que trabalha no teu PC, sem subscrições?",
-        cta_desc: "A primeira versão pública (v0.1.1) está em preparação: instalador, versão portátil e pacote offline.",
+        cta_desc: "A primeira versão pública (v0.1.1) está em preparação: instalador e versão portátil.",
         hf_hub_badge: "CATÁLOGO & EXPLORADOR GGUF",
         hf_hub_title: "Catálogo de Modelos de Inteligência Artificial",
         hf_hub_desc: "Pesquisa, compara quantizações e obtém links diretos de ficheiros .gguf diretamente do Hugging Face — com suporte a GGUF divididos e separação de projetores de visão (mmproj).",
@@ -2805,17 +2782,17 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         dl_desc: "Compatível com Windows 10 e Windows 11 (64-bit). Os ficheiros ficam disponíveis aqui assim que a primeira release for publicada no GitHub.",
         dl_desc_ready: "Compatível com Windows 10 e Windows 11 (64-bit). Release {tag} detetada no GitHub ({date}).",
         dl_recommended: "RECOMENDADO • SEM IA",
-        dl_portable: "PORTÁTIL • COM IA",
+        dl_portable: "PORTÁTIL • COM IA, SEM INTERNET",
         dl_installer_title: "Instalador Windows (.exe)",
-        dl_installer_desc: "Instala com atalhos no Ambiente de Trabalho e no menu Iniciar. Não traz nenhuma IA: escolhes e descarregas a que quiseres dentro do programa.",
+        dl_installer_desc: "Só o programa, com atalhos no Ambiente de Trabalho e no menu Iniciar. A IA e o resto descarregam-se dentro dele, com internet. Cerca de 1,1 GB.",
         dl_inst_1: "Processador, NVIDIA (CUDA) e Vulkan",
-        dl_inst_2: "Sem IA incluída",
+        dl_inst_2: "Voz, ditado e pesquisa: um botão nas Definições (cerca de 1,3 GB)",
         dl_inst_3: "Desinstalação limpa e sem telemetria",
         dl_portable_title: "Versão Portátil (.zip)",
-        dl_portable_desc: "Extrai e usa, sem instalar. Já traz duas IAs, Gemma 4 E4B e 26B, voz e ditado. Cerca de 25 GB.",
-        dl_port_1: "Gemma 4 E4B e 26B prontas a usar",
-        dl_port_2: "Sem instalação",
-        dl_port_3: "Voz e ditado incluídos",
+        dl_portable_desc: "Extrai e usa, sem instalar. Já traz IA, voz, ditado e pesquisa nos documentos. Funciona sem internet. Cerca de 3,7 GB.",
+        dl_port_1: "LFM3-1.7B: só texto, não vê imagens",
+        dl_port_2: "Voz, ditado e pesquisa nos documentos",
+        dl_port_3: "Outras IAs descarregam-se no programa",
         btn_dl_installer: "Disponível em breve",
         btn_dl_portable: "Disponível em breve",
         btn_dl_installer_live: "Descarregar Instalador (.exe)",
@@ -2827,7 +2804,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         req_min_1: "Windows 10 / 11 (64-bit)",
         req_min_2: "CPU x64 com 4 núcleos",
         req_min_3: "16 GB de RAM, ou 8 GB com uma placa gráfica de 8 GB",
-        req_min_4: "10 GB livres (instalador e uma IA pequena)",
+        req_min_4: "Cerca de 5 GB livres para começar",
         req_rec_label: "RECOMENDADO",
         req_rec_1: "32 GB de RAM e placa de 8 GB",
         req_rec_2: "Placa NVIDIA com 8 GB ou mais (testada: RTX 5050)",
@@ -2869,7 +2846,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         c_docs_t: "Documentos com citações",
         c_docs_d: "Junta PDF, Word ou texto e pergunta. A resposta mostra de que parte do documento veio.",
         c_voice_t: "Voz e ditado no PC",
-        c_voice_d: "Ditado em 10 línguas e voz de origem em 9. O chinês instala-se com um botão.",
+        c_voice_d: "Ditado em 10 línguas e voz em 9. Vêm no portátil; no instalador, com um botão nas Definições (cerca de 1,3 GB, com internet). As vozes Piper, chinês incluído, têm outro botão (cerca de 830 MB).",
         c_vision_t: "Vê imagens",
         c_vision_d: "Com um modelo que tenha visão, arrasta uma imagem e pergunta sobre ela.",
         c_browser_t: "Browser integrado",
@@ -2898,7 +2875,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         faq_gpu_q: "Preciso de placa gráfica?",
         faq_gpu_a: "Não. Sem placa dedicada a IA corre no processador, mais devagar. Com 16 GB de RAM já dá para uma IA pequena.",
         faq_off_q: "Funciona 100% sem internet?",
-        faq_off_a: "Sim. Com o portátil, ou com o instalador mais o pacote offline, não precisas de internet no dia a dia. A rede só é usada no que pedires: pesquisa na Web, descarregar modelos ou procurar atualizações.",
+        faq_off_a: "Sim. O portátil já vem pronto. No instalador, descarrega primeiro a IA, a voz, o ditado e a pesquisa. Depois, a rede só é usada no que pedires: pesquisa na Web, descarregar modelos ou vozes, ou procurar atualizações.",
         faq_priv_q: "Para onde vão as minhas conversas?",
         faq_priv_a: "Ficam numa pasta do teu computador. Os registos do programa não guardam o texto das conversas. Nada é enviado para fora, a não ser a pesquisa na Web quando a ligas.",
         faq_lic_q: "Qual é a licença?",
@@ -2906,15 +2883,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         gpu_note_title: "Ainda não testado",
         gpu_note_text: "AMD Radeon, Intel Arc e NVIDIA antigas usam Vulkan. Está preparado, mas não temos essas placas para experimentar. Se tens uma, conta-nos como correu.",
         dl_pc_link: "Não sabes se o teu PC aguenta? Vê aqui.",
-        dl_offline: "SEM INTERNET",
-        dl_offline_title: "Pacote offline (.zip)",
-        dl_offline_desc: "Para instalar sem internet. Põe-no na mesma pasta do instalador, que o extrai. Cerca de 25 GB.",
-        dl_off_1: "As mesmas duas IAs",
-        dl_off_2: "Voz, ditado e dicionários",
-        dl_off_3: "Usa-se junto do instalador (.exe)",
-        btn_dl_offline: "Disponível em breve",
-        btn_dl_offline_live: "Descarregar pacote offline",
-        req_min_5: "60 GB livres para os pacotes completos",
+        req_min_5: "Cada IA maior precisa de mais espaço",
         to_top: "Voltar ao topo",
         section_link: "Ligação direta a esta secção",
         footer_license: "Software livre: GPL-3.0 ou posterior",
@@ -2959,7 +2928,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         start_title: "Como Começar com o Simplexity",
         start_desc: "Sem contas na nuvem, sem comandos complicados no terminal. Pronto em poucos minutos.",
         step_1_title: "1. Baixar o Simplexity",
-        step_1_desc: "Escolha o instalador (sem IA), o portátil (com IA) ou, para instalar sem internet, o instalador mais o pacote offline.",
+        step_1_desc: "Escolha o instalador, que baixa o resto dentro do programa, ou o portátil, que já traz uma IA.",
         step_1_link: "Ver opções de download",
         step_2_title: "2. Escolher um Modelo .GGUF",
         step_2_desc: "Baixe modelos abertos direto do explorador Hugging Face (como Qwen, Gemma ou Ornith) ou use arquivos que você já tem.",
@@ -2973,19 +2942,19 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         faq_badge: "PERGUNTAS FREQUENTES",
         faq_title: "Dúvidas comuns",
         faq_1_q: "Preciso de internet, conta ou assinatura?",
-        faq_1_a: "Não. Depois de baixar o programa e um modelo .gguf, tudo funciona offline, sem contas, chaves API ou assinaturas. A internet só é usada se você baixar modelos ou ativar a busca web opcional.",
+        faq_1_a: "Você não precisa de conta nem de assinatura. O portátil funciona logo sem internet. No instalador, você precisa dela para baixar a IA, a voz, o ditado e a busca nos documentos. Depois, funciona offline.",
         faq_2_q: "O que consigo rodar em uma GPU de 8 GB?",
         faq_2_a: "Modelos de 4B a 9B (como o Gemma 4 E4B) cabem em uma placa de 8 GB. Com 32 GB de RAM, modelos MoE maiores (26B a 35B) também funcionam, divididos entre a placa e a RAM, mais devagar.",
         faq_3_q: "O assistente pode apagar arquivos ou alterar o Windows sem perguntar?",
         faq_3_a: "Não. O trabalho em arquivos fica restrito às pastas autorizadas. Leituras simples rodam direto; alterações no sistema, comandos sensíveis e pontes externas exigem aprovação explícita.",
-        faq_4_q: "Instalador, portátil ou pacote offline?",
-        faq_4_a: "O instalador (.exe) é o menor e não traz IA: você escolhe uma dentro do programa. O portátil (.zip) dispensa instalação e traz o Gemma 4 E4B e 26B, voz e ditado. O pacote offline tem as mesmas IAs, voz e dicionários: coloque-o na pasta do instalador, que o extrai, e instale sem internet. Cada um dos dois pacotes tem cerca de 25 GB.",
+        faq_4_q: "Instalador ou portátil?",
+        faq_4_a: "O instalador (.exe, cerca de 1,1 GB) traz só o programa: a IA, a voz, o ditado e a busca nos documentos são baixados dentro dele, com internet. O portátil (.zip, cerca de 3,7 GB) é só extrair e usar: já traz a LFM3-1.7B, que só trabalha com texto, a voz, o ditado e a busca. Nos dois, a E4B, a 26B e outras IAs são baixadas dentro do programa.",
         faq_5_q: "Que placas de vídeo funcionam?",
         faq_5_a: "NVIDIA com CUDA: testada, em uma RTX 5050 de 8 GB. AMD Radeon, Intel Arc e NVIDIA antigas (GTX 10 e anteriores): usam Vulkan. Sem placa dedicada, roda no processador, Intel ou AMD.",
         faq_6_q: "Quando sai a primeira versão pública?",
         faq_6_a: "A primeira versão pública (v0.1.1) está em preparação. Assim que publicada no GitHub Releases, a aba Baixar detecta automaticamente e libera os links diretos.",
         cta_title: "Quer uma IA que trabalha no seu PC, sem assinaturas?",
-        cta_desc: "A primeira versão pública (v0.1.1) está em preparação: instalador, versão portátil e pacote offline.",
+        cta_desc: "A primeira versão pública (v0.1.1) está em preparação: instalador e versão portátil.",
         hf_hub_badge: "CATÁLOGO & EXPLORADOR GGUF",
         hf_hub_title: "Catálogo de Modelos de Inteligência Artificial",
         hf_hub_desc: "Pesquise, compare quantizações e obtenha links diretos de arquivos .gguf do Hugging Face — com suporte a GGUF divididos e separação de mmproj.",
@@ -3056,17 +3025,17 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         dl_desc: "Compatível com Windows 10 e Windows 11 (64-bit). Os arquivos ficam disponíveis aqui assim que a primeira release for publicada no GitHub.",
         dl_desc_ready: "Compatível com Windows 10 e Windows 11 (64-bit). Release {tag} detectada no GitHub ({date}).",
         dl_recommended: "RECOMENDADO • SEM IA",
-        dl_portable: "PORTÁTIL • COM IA",
+        dl_portable: "PORTÁTIL • COM IA, SEM INTERNET",
         dl_installer_title: "Instalador Windows (.exe)",
-        dl_installer_desc: "Instala com atalhos na Área de Trabalho e no menu Iniciar. Não traz nenhuma IA: você escolhe e baixa a que quiser dentro do programa.",
+        dl_installer_desc: "Só o programa, com atalhos na Área de Trabalho e no menu Iniciar. A IA e o resto são baixados dentro dele, com internet. Cerca de 1,1 GB.",
         dl_inst_1: "Processador, NVIDIA (CUDA) e Vulkan",
-        dl_inst_2: "Sem IA incluída",
+        dl_inst_2: "Voz, ditado e busca: um botão nas Configurações (cerca de 1,3 GB)",
         dl_inst_3: "Desinstalação limpa e sem telemetria",
         dl_portable_title: "Versão Portátil (.zip)",
-        dl_portable_desc: "Extraia e use, sem instalar. Já traz duas IAs, Gemma 4 E4B e 26B, voz e ditado. Cerca de 25 GB.",
-        dl_port_1: "Gemma 4 E4B e 26B prontas para usar",
-        dl_port_2: "Sem instalação",
-        dl_port_3: "Voz e ditado incluídos",
+        dl_portable_desc: "Extraia e use, sem instalar. Já traz IA, voz, ditado e busca nos documentos. Funciona sem internet. Cerca de 3,7 GB.",
+        dl_port_1: "LFM3-1.7B: só texto, não vê imagens",
+        dl_port_2: "Voz, ditado e busca nos documentos",
+        dl_port_3: "Outras IAs são baixadas no programa",
         btn_dl_installer: "Disponível em breve",
         btn_dl_portable: "Disponível em breve",
         btn_dl_installer_live: "Baixar Instalador (.exe)",
@@ -3078,7 +3047,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         req_min_1: "Windows 10 / 11 (64-bit)",
         req_min_2: "CPU x64 com 4 núcleos",
         req_min_3: "16 GB de RAM, ou 8 GB com uma placa de vídeo de 8 GB",
-        req_min_4: "10 GB livres (instalador e uma IA pequena)",
+        req_min_4: "Cerca de 5 GB livres para começar",
         req_rec_label: "RECOMENDADO",
         req_rec_1: "32 GB de RAM e placa de 8 GB",
         req_rec_2: "Placa NVIDIA com 8 GB ou mais (testada: RTX 5050)",
@@ -3120,7 +3089,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         c_docs_t: "Documentos com citações",
         c_docs_d: "Anexe PDF, Word ou texto e pergunte. A resposta mostra de que parte do documento veio.",
         c_voice_t: "Voz e ditado no PC",
-        c_voice_d: "Ditado em 10 idiomas e voz de fábrica em 9. O chinês se instala com um botão.",
+        c_voice_d: "Ditado em 10 idiomas e voz em 9. Vêm no portátil; no instalador, com um botão nas Configurações (cerca de 1,3 GB, com internet). As vozes Piper, incluindo chinês, têm outro botão (cerca de 830 MB).",
         c_vision_t: "Vê imagens",
         c_vision_d: "Com um modelo que tenha visão, arraste uma imagem e pergunte sobre ela.",
         c_browser_t: "Navegador integrado",
@@ -3149,7 +3118,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         faq_gpu_q: "Preciso de placa de vídeo?",
         faq_gpu_a: "Não. Sem placa dedicada a IA roda no processador, mais devagar. Com 16 GB de RAM já dá para uma IA pequena.",
         faq_off_q: "Funciona 100% sem internet?",
-        faq_off_a: "Sim. Com o portátil, ou com o instalador mais o pacote offline, você não precisa de internet no dia a dia. A rede só é usada no que você pedir: pesquisa na Web, baixar modelos ou verificar atualizações.",
+        faq_off_a: "Sim. O portátil já vem pronto. No instalador, baixe primeiro a IA, a voz, o ditado e a busca. Depois, a rede só é usada no que você pedir: busca na Web, baixar modelos ou vozes, ou procurar atualizações.",
         faq_priv_q: "Para onde vão as minhas conversas?",
         faq_priv_a: "Ficam em uma pasta do seu computador. Os registros do programa não guardam o texto das conversas. Nada é enviado para fora, a não ser a pesquisa na Web quando você a liga.",
         faq_lic_q: "Qual é a licença?",
@@ -3157,15 +3126,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         gpu_note_title: "Ainda não testado",
         gpu_note_text: "AMD Radeon, Intel Arc e NVIDIA antigas usam Vulkan. Está preparado, mas não temos essas placas para testar. Se você tem uma, conte para nós como foi.",
         dl_pc_link: "Não sabe se o seu PC aguenta? Veja aqui.",
-        dl_offline: "SEM INTERNET",
-        dl_offline_title: "Pacote offline (.zip)",
-        dl_offline_desc: "Para instalar sem internet. Coloque-o na mesma pasta do instalador, que o extrai. Cerca de 25 GB.",
-        dl_off_1: "As mesmas duas IAs",
-        dl_off_2: "Voz, ditado e dicionários",
-        dl_off_3: "Usado junto com o instalador (.exe)",
-        btn_dl_offline: "Disponível em breve",
-        btn_dl_offline_live: "Baixar pacote offline",
-        req_min_5: "60 GB livres para os pacotes completos",
+        req_min_5: "Cada IA maior precisa de mais espaço",
         to_top: "Voltar ao topo",
         section_link: "Link direto para esta seção",
         footer_license: "Software livre: GPL-3.0 ou posterior",
@@ -3210,7 +3171,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         start_title: "How to Get Started",
         start_desc: "No cloud sign-ups, no complex terminal commands. Ready in minutes.",
         step_1_title: "1. Download Simplexity",
-        step_1_desc: "Pick the installer (no AI), the portable version (with AI) or, to install without internet, the installer plus the offline pack.",
+        step_1_desc: "Choose the installer, which downloads the rest inside the app, or the portable, which already includes an AI.",
         step_1_link: "See download options",
         step_2_title: "2. Choose a .GGUF Model",
         step_2_desc: "Download open models straight from the Hugging Face explorer (Qwen, Gemma, Ornith, etc.) or bring your own weights.",
@@ -3224,19 +3185,19 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         faq_badge: "FAQ",
         faq_title: "Common questions",
         faq_1_q: "Do I need internet, an account, or a subscription?",
-        faq_1_a: "No. Once you have the app and a .gguf model on disk, everything runs offline without accounts, API keys, or subscriptions. Internet is only used if you download models or opt into web search.",
+        faq_1_a: "No account or subscription needed. The portable works offline right away. With the installer, you need internet to download the AI, voice, dictation and document search. After that, it works offline.",
         faq_2_q: "What can I run on an 8 GB GPU?",
         faq_2_a: "4B to 9B models (like Gemma 4 E4B) fit on an 8 GB card. With 32 GB of RAM, larger MoE models (26B to 35B) also run, split between card and RAM, more slowly.",
         faq_3_q: "Can the assistant delete files or change Windows without asking?",
         faq_3_a: "No. File operations stay inside authorized project folders. Read-only diagnostics run directly; system changes, sensitive commands, and external app bridges require explicit approval.",
-        faq_4_q: "Installer, portable or offline pack?",
-        faq_4_a: "The installer (.exe) is the smallest and has no AI: you choose one inside the app. The portable (.zip) needs no install and ships Gemma 4 E4B and 26B, voice and dictation. The offline pack has the same AIs, voice and dictionaries: put it in the installer’s folder, which extracts it, and install without internet. Each of the two packs is about 25 GB.",
+        faq_4_q: "Installer or portable?",
+        faq_4_a: "The installer (.exe, about 1.1 GB) has only the app: the AI, voice, dictation and document search are downloaded inside it, over the internet. With the portable (.zip, about 3.7 GB) you just unzip and use it: it already has LFM3-1.7B, which handles text only, plus voice, dictation and document search. In both, E4B, 26B and other AIs are downloaded inside the app.",
         faq_5_q: "Which graphics cards work?",
         faq_5_a: "NVIDIA with CUDA: tested, on an 8 GB RTX 5050. AMD Radeon, Intel Arc and older NVIDIA (GTX 10 and earlier): they use Vulkan. Without a dedicated card it runs on the processor, Intel or AMD.",
         faq_6_q: "When will the first public release be available?",
         faq_6_a: "The first public release (v0.1.1) is in preparation. Once published on GitHub Releases, the Download tab automatically detects it and enables direct links.",
         cta_title: "Want an AI that works on your PC with no subscriptions?",
-        cta_desc: "The first public release (v0.1.1) is in preparation: installer, portable version and offline pack.",
+        cta_desc: "The first public release (v0.1.1) is in preparation: installer and portable version.",
         hf_hub_badge: "GGUF CATALOG & EXPLORER",
         hf_hub_title: "AI Models Catalog",
         hf_hub_desc: "Search, compare quantizations, and get direct .gguf links from Hugging Face — with split GGUF grouping and vision projector (mmproj) separation.",
@@ -3307,17 +3268,17 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         dl_desc: "Compatible with Windows 10 and Windows 11 (64-bit). Installers appear here once the first GitHub release is published.",
         dl_desc_ready: "Compatible with Windows 10 and Windows 11 (64-bit). Release {tag} detected on GitHub ({date}).",
         dl_recommended: "RECOMMENDED • NO AI INCLUDED",
-        dl_portable: "PORTABLE • AI INCLUDED",
+        dl_portable: "PORTABLE • AI INCLUDED, WORKS OFFLINE",
         dl_installer_title: "Windows Installer (.exe)",
-        dl_installer_desc: "Installs with Desktop and Start menu shortcuts. No AI inside: you pick and download the one you want from the app.",
+        dl_installer_desc: "Just the app, with Desktop and Start menu shortcuts. The AI and the rest are downloaded inside it, over the internet. About 1.1 GB.",
         dl_inst_1: "Processor, NVIDIA (CUDA) and Vulkan",
-        dl_inst_2: "No AI included",
+        dl_inst_2: "Voice, dictation and search: one button in Settings (about 1.3 GB)",
         dl_inst_3: "Clean uninstall, no telemetry",
         dl_portable_title: "Portable Archive (.zip)",
-        dl_portable_desc: "Unzip and use, no install. Ships two AIs, Gemma 4 E4B and 26B, voice and dictation. About 25 GB.",
-        dl_port_1: "Gemma 4 E4B and 26B ready to use",
-        dl_port_2: "No installation",
-        dl_port_3: "Voice and dictation included",
+        dl_portable_desc: "Unzip and use, no install. AI, voice, dictation and document search included. Works without internet. About 3.7 GB.",
+        dl_port_1: "LFM3-1.7B: text only, no images",
+        dl_port_2: "Voice, dictation and document search",
+        dl_port_3: "Other AIs are downloaded in the app",
         btn_dl_installer: "Coming soon",
         btn_dl_portable: "Coming soon",
         btn_dl_installer_live: "Download Installer (.exe)",
@@ -3329,7 +3290,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         req_min_1: "Windows 10 / 11 (64-bit)",
         req_min_2: "Quad-core x64 CPU",
         req_min_3: "16 GB of RAM, or 8 GB with an 8 GB graphics card",
-        req_min_4: "10 GB free (installer and one small AI)",
+        req_min_4: "About 5 GB free to start",
         req_rec_label: "RECOMMENDED",
         req_rec_1: "32 GB of RAM and an 8 GB card",
         req_rec_2: "NVIDIA card with 8 GB or more (tested: RTX 5050)",
@@ -3371,7 +3332,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         c_docs_t: "Documents with citations",
         c_docs_d: "Add PDF, Word or text files and ask. The answer shows which part of the document it came from.",
         c_voice_t: "Voice and dictation on your PC",
-        c_voice_d: "Dictation in 10 languages and built-in voice in 9. Chinese installs with one button.",
+        c_voice_d: "Dictation in 10 languages and voice in 9. Included in the portable; with the installer, one button in Settings (about 1.3 GB, needs internet). Piper voices, Chinese included, have their own button (about 830 MB).",
         c_vision_t: "Sees images",
         c_vision_d: "With a vision-capable model, drop an image and ask about it.",
         c_browser_t: "Built-in browser",
@@ -3400,7 +3361,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         faq_gpu_q: "Do I need a graphics card?",
         faq_gpu_a: "No. Without a dedicated card the AI runs on the processor, more slowly. 16 GB of RAM is enough for a small AI.",
         faq_off_q: "Does it work fully offline?",
-        faq_off_a: "Yes. With the portable version, or the installer plus the offline pack, you need no internet day to day. The network is only used for what you ask for: web search, downloading models or checking for updates.",
+        faq_off_a: "Yes. The portable is ready to go. With the installer, first download the AI, voice, dictation and search. After that, the network is only used for what you ask: web search, downloading models or voices, or checking for updates.",
         faq_priv_q: "Where do my chats go?",
         faq_priv_a: "They stay in a folder on your computer. The app’s logs keep no conversation text. Nothing is sent out, except web search when you turn it on.",
         faq_lic_q: "What is the license?",
@@ -3408,15 +3369,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         gpu_note_title: "Not tested yet",
         gpu_note_text: "AMD Radeon, Intel Arc and older NVIDIA cards use Vulkan. It is ready, but we do not have those cards to try it. If you have one, tell us how it went.",
         dl_pc_link: "Not sure your PC can handle it? Check here.",
-        dl_offline: "NO INTERNET NEEDED",
-        dl_offline_title: "Offline pack (.zip)",
-        dl_offline_desc: "To install without internet. Put it in the same folder as the installer, which extracts it. About 25 GB.",
-        dl_off_1: "The same two AIs",
-        dl_off_2: "Voice, dictation and dictionaries",
-        dl_off_3: "Used together with the installer (.exe)",
-        btn_dl_offline: "Coming soon",
-        btn_dl_offline_live: "Download offline pack",
-        req_min_5: "60 GB free for the full packs",
+        req_min_5: "Each larger AI needs more space",
         to_top: "Back to top",
         section_link: "Direct link to this section",
         footer_license: "Free software: GPL-3.0 or later",
@@ -3461,7 +3414,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         start_title: "Cómo Empezar",
         start_desc: "Sin cuentas en la nube ni comandos complejos. Listo en minutos.",
         step_1_title: "1. Descargar Simplexity",
-        step_1_desc: "Elige el instalador (sin IA), la versión portátil (con IA) o, para instalar sin internet, el instalador más el paquete offline.",
+        step_1_desc: "Elige el instalador, que descarga el resto dentro del programa, o el portátil, que ya trae una IA.",
         step_1_link: "Ver opciones de descarga",
         step_2_title: "2. Elegir un Modelo .GGUF",
         step_2_desc: "Descarga modelos abiertos desde el explorador Hugging Face (Qwen, Gemma, Ornith) o usa tus propios archivos.",
@@ -3475,19 +3428,19 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         faq_badge: "PREGUNTAS FRECUENTES",
         faq_title: "Dudas comunes",
         faq_1_q: "¿Necesito internet, cuenta o suscripción?",
-        faq_1_a: "No. Con la app y un modelo .gguf en disco todo funciona offline, sin cuentas ni suscripciones. Internet solo se usa para descargas o búsqueda web opcional.",
+        faq_1_a: "No necesitas cuenta ni suscripción. El portátil funciona sin internet desde el principio. Con el instalador, la necesitas para descargar la IA, la voz, el dictado y la búsqueda en documentos. Después, funciona sin conexión.",
         faq_2_q: "¿Qué puedo ejecutar en una GPU de 8 GB?",
         faq_2_a: "Los modelos de 4B a 9B (como Gemma 4 E4B) caben en una tarjeta de 8 GB. Con 32 GB de RAM, los MoE mayores (26B a 35B) también funcionan, repartidos entre tarjeta y RAM, más lentos.",
         faq_3_q: "¿Puede borrar archivos o cambiar Windows sin preguntar?",
         faq_3_a: "No. Solo opera en carpetas autorizadas y exige aprobación explícita para cambios del sistema o apps externas.",
-        faq_4_q: "¿Instalador, portátil o paquete offline?",
-        faq_4_a: "El instalador (.exe) es el más pequeño y no trae IA: eliges una dentro de la aplicación. El portátil (.zip) no necesita instalación y trae Gemma 4 E4B y 26B, voz y dictado. El paquete offline tiene las mismas IA, voz y diccionarios: ponlo en la carpeta del instalador, que lo extrae, e instala sin internet. Cada uno de los dos paquetes ocupa unos 25 GB.",
+        faq_4_q: "¿Instalador o portátil?",
+        faq_4_a: "El instalador (.exe, unos 1,1 GB) lleva solo el programa: la IA, la voz, el dictado y la búsqueda en documentos se descargan dentro de él, con internet. El portátil (.zip, unos 3,7 GB) es descomprimir y usar: ya trae LFM3-1.7B, que solo trata texto, la voz, el dictado y la búsqueda. En ambos, E4B, 26B y otras IA se descargan dentro del programa.",
         faq_5_q: "¿Qué tarjetas gráficas funcionan?",
         faq_5_a: "NVIDIA con CUDA: probada, en una RTX 5050 de 8 GB. AMD Radeon, Intel Arc y NVIDIA antiguas (GTX 10 y anteriores): usan Vulkan. Sin tarjeta dedicada, funciona en el procesador, Intel o AMD.",
         faq_6_q: "¿Cuándo sale la primera versión pública?",
         faq_6_a: "La versión v0.1.1 está en preparación. Cuando se publique en GitHub Releases, la pestaña Descargar activará los enlaces automáticamente.",
         cta_title: "¿Quieres una IA que trabaje en tu PC sin suscripciones?",
-        cta_desc: "La primera versión pública (v0.1.1) está en preparación: instalador, versión portátil y paquete offline.",
+        cta_desc: "La primera versión pública (v0.1.1) está en preparación: instalador y versión portátil.",
         hf_hub_badge: "CATÁLOGO Y EXPLORADOR GGUF",
         hf_hub_title: "Catálogo de Modelos de IA",
         hf_hub_desc: "Busca, compara cuantizaciones y obtén enlaces directos .gguf desde Hugging Face con soporte para GGUF divididos y mmproj.",
@@ -3558,17 +3511,17 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         dl_desc: "Compatible con Windows 10 y 11 (64-bit). Los archivos aparecerán aquí al publicar la primera release.",
         dl_desc_ready: "Compatible con Windows 10 y 11 (64-bit). Release {tag} detectada en GitHub ({date}).",
         dl_recommended: "RECOMENDADO • SIN IA",
-        dl_portable: "PORTÁTIL • CON IA",
+        dl_portable: "PORTÁTIL • CON IA, SIN INTERNET",
         dl_installer_title: "Instalador Windows (.exe)",
-        dl_installer_desc: "Se instala con accesos en el Escritorio y el menú Inicio. No trae IA: eliges y descargas la que quieras desde la aplicación.",
+        dl_installer_desc: "Solo el programa, con accesos en el Escritorio y el menú Inicio. La IA y lo demás se descargan dentro de él, con internet. Unos 1,1 GB.",
         dl_inst_1: "Procesador, NVIDIA (CUDA) y Vulkan",
-        dl_inst_2: "Sin IA incluida",
+        dl_inst_2: "Voz, dictado y búsqueda: un botón en Ajustes (unos 1,3 GB)",
         dl_inst_3: "Desinstalación limpia y sin telemetría",
         dl_portable_title: "Versión Portátil (.zip)",
-        dl_portable_desc: "Descomprime y usa, sin instalar. Trae dos IA, Gemma 4 E4B y 26B, voz y dictado. Unos 25 GB.",
-        dl_port_1: "Gemma 4 E4B y 26B listas para usar",
-        dl_port_2: "Sin instalación",
-        dl_port_3: "Voz y dictado incluidos",
+        dl_portable_desc: "Descomprime y usa, sin instalar. Ya trae IA, voz, dictado y búsqueda en documentos. Funciona sin internet. Unos 3,7 GB.",
+        dl_port_1: "LFM3-1.7B: solo texto, no ve imágenes",
+        dl_port_2: "Voz, dictado y búsqueda en documentos",
+        dl_port_3: "Otras IA se descargan en el programa",
         btn_dl_installer: "Disponible pronto",
         btn_dl_portable: "Disponible pronto",
         btn_dl_installer_live: "Descargar Instalador (.exe)",
@@ -3580,7 +3533,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         req_min_1: "Windows 10 / 11 (64-bit)",
         req_min_2: "CPU x64 de 4 núcleos",
         req_min_3: "16 GB de RAM, u 8 GB con una tarjeta gráfica de 8 GB",
-        req_min_4: "10 GB libres (instalador y una IA pequeña)",
+        req_min_4: "Unos 5 GB libres para empezar",
         req_rec_label: "RECOMENDADO",
         req_rec_1: "32 GB de RAM y tarjeta de 8 GB",
         req_rec_2: "Tarjeta NVIDIA de 8 GB o más (probada: RTX 5050)",
@@ -3622,7 +3575,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         c_docs_t: "Documentos con citas",
         c_docs_d: "Añade PDF, Word o texto y pregunta. La respuesta muestra de qué parte del documento viene.",
         c_voice_t: "Voz y dictado en el PC",
-        c_voice_d: "Dictado en 10 idiomas y voz incluida en 9. El chino se instala con un botón.",
+        c_voice_d: "Dictado en 10 idiomas y voz en 9. Vienen en el portátil; con el instalador, con un botón en Ajustes (unos 1,3 GB, con internet). Las voces Piper, chino incluido, tienen otro botón (unos 830 MB).",
         c_vision_t: "Ve imágenes",
         c_vision_d: "Con un modelo con visión, arrastra una imagen y pregunta sobre ella.",
         c_browser_t: "Navegador integrado",
@@ -3651,7 +3604,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         faq_gpu_q: "¿Necesito tarjeta gráfica?",
         faq_gpu_a: "No. Sin tarjeta dedicada la IA funciona en el procesador, más despacio. Con 16 GB de RAM basta para una IA pequeña.",
         faq_off_q: "¿Funciona 100 % sin internet?",
-        faq_off_a: "Sí. Con la versión portátil, o el instalador más el paquete offline, no necesitas internet en el día a día. La red solo se usa para lo que pidas: búsqueda web, descargar modelos o buscar actualizaciones.",
+        faq_off_a: "Sí. El portátil ya viene listo. Con el instalador, descarga primero la IA, la voz, el dictado y la búsqueda. Después, la red solo se usa para lo que pidas: búsqueda web, descargar modelos o voces, o buscar actualizaciones.",
         faq_priv_q: "¿Adónde van mis conversaciones?",
         faq_priv_a: "Se quedan en una carpeta de tu ordenador. Los registros de la aplicación no guardan el texto. No se envía nada fuera, salvo la búsqueda web cuando la activas.",
         faq_lic_q: "¿Qué licencia tiene?",
@@ -3659,15 +3612,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         gpu_note_title: "Aún sin probar",
         gpu_note_text: "AMD Radeon, Intel Arc y las NVIDIA antiguas usan Vulkan. Está preparado, pero no tenemos esas tarjetas para probarlo. Si tienes una, cuéntanos cómo fue.",
         dl_pc_link: "¿No sabes si tu PC puede? Compruébalo aquí.",
-        dl_offline: "SIN INTERNET",
-        dl_offline_title: "Paquete offline (.zip)",
-        dl_offline_desc: "Para instalar sin internet. Ponlo en la misma carpeta que el instalador, que lo extrae. Unos 25 GB.",
-        dl_off_1: "Las mismas dos IA",
-        dl_off_2: "Voz, dictado y diccionarios",
-        dl_off_3: "Se usa junto con el instalador (.exe)",
-        btn_dl_offline: "Disponible pronto",
-        btn_dl_offline_live: "Descargar paquete offline",
-        req_min_5: "60 GB libres para los paquetes completos",
+        req_min_5: "Cada IA más grande necesita más espacio",
         to_top: "Volver arriba",
         section_link: "Enlace directo a esta sección",
         footer_license: "Software libre: GPL-3.0 o posterior",
@@ -3712,7 +3657,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         start_title: "Comment Démarrer",
         start_desc: "Sans compte cloud ni ligne de commande.",
         step_1_title: "1. Télécharger Simplexity",
-        step_1_desc: "Choisissez l’installateur (sans IA), la version portable (avec IA) ou, pour installer sans internet, l’installateur et le pack hors ligne.",
+        step_1_desc: "Choisissez l’installateur, qui télécharge le reste dans l’application, ou la version portable, qui contient déjà une IA.",
         step_1_link: "Voir les options",
         step_2_title: "2. Choisir un Modèle .GGUF",
         step_2_desc: "Téléchargez depuis Hugging Face ou utilisez vos propres fichiers.",
@@ -3726,19 +3671,19 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         faq_badge: "FAQ",
         faq_title: "Questions fréquentes",
         faq_1_q: "Faut-il Internet, un compte ou un abonnement ?",
-        faq_1_a: "Non. Tout fonctionne hors ligne après installation du programme et d'un modèle .gguf.",
+        faq_1_a: "Aucun compte ni abonnement. La version portable fonctionne tout de suite sans internet. Avec l’installateur, il en faut pour télécharger l’IA, la voix, la dictée et la recherche dans les documents. Ensuite, tout fonctionne hors ligne.",
         faq_2_q: "Que peut-on faire tourner sur un GPU de 8 Go ?",
         faq_2_a: "Les modèles de 4B à 9B (comme Gemma 4 E4B) tiennent sur une carte de 8 Go. Avec 32 Go de RAM, des MoE plus gros (26B à 35B) tournent aussi, répartis entre carte et RAM, plus lentement.",
         faq_3_q: "L'assistant peut-il supprimer des fichiers sans demander ?",
         faq_3_a: "Non. Il reste limité aux dossiers autorisés et demande une approbation explicite pour les actions sensibles.",
-        faq_4_q: "Installateur, portable ou pack hors ligne ?",
-        faq_4_a: "L’installateur (.exe) est le plus petit et ne contient pas d’IA : vous en choisissez une dans l’application. La version portable (.zip) se passe d’installation et inclut Gemma 4 E4B et 26B, la voix et la dictée. Le pack hors ligne contient les mêmes IA, la voix et les dictionnaires : placez-le dans le dossier de l’installateur, qui l’extrait. Chacun des deux pèse environ 25 Go.",
+        faq_4_q: "Installateur ou version portable ?",
+        faq_4_a: "L’installateur (.exe, environ 1,1 Go) ne contient que l’application : l’IA, la voix, la dictée et la recherche dans les documents s’y téléchargent, avec internet. La version portable (.zip, environ 3,7 Go) se décompresse et s’utilise : elle contient déjà LFM3-1.7B, qui ne traite que le texte, la voix, la dictée et la recherche. Dans les deux cas, E4B, 26B et d’autres IA se téléchargent dans l’application.",
         faq_5_q: "Quelles cartes graphiques fonctionnent ?",
         faq_5_a: "NVIDIA avec CUDA : testée, sur une RTX 5050 de 8 Go. AMD Radeon, Intel Arc et anciennes NVIDIA (GTX 10 et avant) : via Vulkan. Sans carte dédiée, tout tourne sur le processeur, Intel ou AMD.",
         faq_6_q: "Quand sortira la première version publique ?",
         faq_6_a: "La version v0.1.1 est en préparation et apparaîtra automatiquement dans Télécharger.",
         cta_title: "Envie d'une IA locale sans abonnement ?",
-        cta_desc: "La première version publique (v0.1.1) est en préparation : installateur, version portable et pack hors ligne.",
+        cta_desc: "La première version publique (v0.1.1) est en préparation : installateur et version portable.",
         hf_hub_badge: "CATALOGUE GGUF",
         hf_hub_title: "Catalogue de Modèles d'IA",
         hf_hub_desc: "Recherchez des .gguf sur Hugging Face avec support des fichiers divisés et mmproj.",
@@ -3809,17 +3754,17 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         dl_desc: "Compatible Windows 10 et 11 (64-bit). Disponible dès la première release GitHub.",
         dl_desc_ready: "Compatible Windows 10 et 11 (64-bit). Release {tag} publiée ({date}).",
         dl_recommended: "RECOMMANDÉ • SANS IA",
-        dl_portable: "PORTABLE • IA INCLUSE",
+        dl_portable: "PORTABLE • AVEC IA, SANS INTERNET",
         dl_installer_title: "Installateur Windows (.exe)",
-        dl_installer_desc: "Installation avec raccourcis sur le Bureau et dans le menu Démarrer. Aucune IA incluse : vous choisissez et téléchargez la vôtre dans l’application.",
+        dl_installer_desc: "L’application seule, avec raccourcis sur le Bureau et dans le menu Démarrer. L’IA et le reste s’y téléchargent, avec internet. Environ 1,1 Go.",
         dl_inst_1: "Processeur, NVIDIA (CUDA) et Vulkan",
-        dl_inst_2: "Sans IA incluse",
+        dl_inst_2: "Voix, dictée et recherche : un bouton dans les Paramètres (environ 1,3 Go)",
         dl_inst_3: "Désinstallation propre, sans télémétrie",
         dl_portable_title: "Version Portable (.zip)",
-        dl_portable_desc: "Décompressez et utilisez, sans installer. Deux IA incluses, Gemma 4 E4B et 26B, voix et dictée. Environ 25 Go.",
-        dl_port_1: "Gemma 4 E4B et 26B prêtes à l’emploi",
-        dl_port_2: "Sans installation",
-        dl_port_3: "Voix et dictée incluses",
+        dl_portable_desc: "Décompressez et utilisez, sans installer. IA, voix, dictée et recherche dans les documents incluses. Fonctionne sans internet. Environ 3,7 Go.",
+        dl_port_1: "LFM3-1.7B : texte seulement, ne voit pas les images",
+        dl_port_2: "Voix, dictée et recherche dans les documents",
+        dl_port_3: "D’autres IA se téléchargent dans l’application",
         btn_dl_installer: "Bientôt disponible",
         btn_dl_portable: "Bientôt disponible",
         btn_dl_installer_live: "Télécharger l'installateur (.exe)",
@@ -3831,7 +3776,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         req_min_1: "Windows 10 / 11 (64-bit)",
         req_min_2: "CPU x64 4 cœurs",
         req_min_3: "16 Go de RAM, ou 8 Go avec une carte graphique de 8 Go",
-        req_min_4: "10 Go libres (installateur et une petite IA)",
+        req_min_4: "Environ 5 Go libres pour commencer",
         req_rec_label: "RECOMMANDÉ",
         req_rec_1: "32 Go de RAM et carte de 8 Go",
         req_rec_2: "Carte NVIDIA de 8 Go ou plus (testée : RTX 5050)",
@@ -3873,7 +3818,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         c_docs_t: "Documents avec citations",
         c_docs_d: "Ajoutez des PDF, Word ou textes et posez vos questions. La réponse indique le passage d’origine.",
         c_voice_t: "Voix et dictée sur le PC",
-        c_voice_d: "Dictée en 10 langues et voix incluse dans 9. Le chinois s’installe en un clic.",
+        c_voice_d: "Dictée en 10 langues et voix en 9. Elles sont dans la version portable ; avec l’installateur, un bouton dans les Paramètres les ajoute (environ 1,3 Go, avec internet). Les voix Piper, chinois compris, ont leur propre bouton (environ 830 Mo).",
         c_vision_t: "Voit les images",
         c_vision_d: "Avec un modèle doté de la vision, déposez une image et posez vos questions.",
         c_browser_t: "Navigateur intégré",
@@ -3902,7 +3847,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         faq_gpu_q: "Faut-il une carte graphique ?",
         faq_gpu_a: "Non. Sans carte dédiée, l’IA tourne sur le processeur, plus lentement. 16 Go de RAM suffisent pour une petite IA.",
         faq_off_q: "Fonctionne-t-il entièrement hors ligne ?",
-        faq_off_a: "Oui. Avec la version portable, ou l’installateur et le pack hors ligne, pas besoin d’internet au quotidien. Le réseau ne sert qu’à ce que vous demandez : recherche web, téléchargement de modèles ou mises à jour.",
+        faq_off_a: "Oui. La version portable est prête à l’emploi. Avec l’installateur, téléchargez d’abord l’IA, la voix, la dictée et la recherche. Ensuite, le réseau ne sert qu’à ce que vous demandez : recherche web, téléchargement de modèles ou de voix, ou mises à jour.",
         faq_priv_q: "Où vont mes conversations ?",
         faq_priv_a: "Elles restent dans un dossier de votre ordinateur. Les journaux de l’application ne gardent pas le texte. Rien n’est envoyé, sauf la recherche web quand vous l’activez.",
         faq_lic_q: "Quelle est la licence ?",
@@ -3910,15 +3855,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         gpu_note_title: "Pas encore testé",
         gpu_note_text: "Les cartes AMD Radeon, Intel Arc et les anciennes NVIDIA passent par Vulkan. C’est prêt, mais nous n’avons pas ces cartes pour l’essayer. Si vous en avez une, racontez-nous.",
         dl_pc_link: "Vous doutez que votre PC suive ? Vérifiez ici.",
-        dl_offline: "SANS INTERNET",
-        dl_offline_title: "Pack hors ligne (.zip)",
-        dl_offline_desc: "Pour installer sans internet. Placez-le dans le même dossier que l’installateur, qui l’extrait. Environ 25 Go.",
-        dl_off_1: "Les deux mêmes IA",
-        dl_off_2: "Voix, dictée et dictionnaires",
-        dl_off_3: "S’utilise avec l’installateur (.exe)",
-        btn_dl_offline: "Bientôt disponible",
-        btn_dl_offline_live: "Télécharger le pack hors ligne",
-        req_min_5: "60 Go libres pour les packs complets",
+        req_min_5: "Chaque IA plus grosse demande plus d’espace",
         to_top: "Retour en haut",
         section_link: "Lien direct vers cette section",
         footer_license: "Logiciel libre : GPL-3.0 ou ultérieure",
@@ -3963,7 +3900,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         start_title: "Erste Schritte",
         start_desc: "Kein Cloud-Konto, keine Terminal-Befehle nötig.",
         step_1_title: "1. Simplexity laden",
-        step_1_desc: "Nimm den Installer (ohne KI), die portable Version (mit KI) oder, ohne Internet, Installer plus Offline-Paket.",
+        step_1_desc: "Wähle den Installer, der den Rest im Programm herunterlädt, oder die portable Version, die schon eine KI enthält.",
         step_1_link: "Optionen ansehen",
         step_2_title: "2. .GGUF-Modell wählen",
         step_2_desc: "Direkt über Hugging Face laden oder eigene Dateien verwenden.",
@@ -3977,19 +3914,19 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         faq_badge: "FAQ",
         faq_title: "Häufige Fragen",
         faq_1_q: "Brauche ich Internet, Konto oder Abo?",
-        faq_1_a: "Nein. Mit App und .gguf-Modell läuft alles offline ohne Konto oder Abo.",
+        faq_1_a: "Kein Konto und kein Abo nötig. Die portable Version läuft sofort ohne Internet. Beim Installer brauchst du es, um KI, Stimme, Diktat und Dokumentsuche herunterzuladen. Danach läuft alles offline.",
         faq_2_q: "Was läuft auf einer 8-GB-GPU?",
         faq_2_a: "Modelle mit 4B bis 9B (z. B. Gemma 4 E4B) passen auf eine 8-GB-Karte. Mit 32 GB RAM laufen auch größere MoE (26B bis 35B), verteilt auf Karte und RAM, langsamer.",
         faq_3_q: "Darf der Assistent Dateien ohne Rückfrage löschen?",
         faq_3_a: "Nein. Systemänderungen und externe Apps erfordern Ihre explizite Freigabe.",
-        faq_4_q: "Installer, portabel oder Offline-Paket?",
-        faq_4_a: "Der Installer (.exe) ist am kleinsten und enthält keine KI: Du wählst sie im Programm. Die portable Version (.zip) braucht keine Installation und bringt Gemma 4 E4B und 26B, Stimme und Diktat mit. Das Offline-Paket enthält dieselben KIs, Stimme und Wörterbücher: in den Ordner des Installers legen, er entpackt es. Jedes der beiden Pakete ist etwa 25 GB groß.",
+        faq_4_q: "Installer oder portable Version?",
+        faq_4_a: "Der Installer (.exe, etwa 1,1 GB) enthält nur das Programm: KI, Stimme, Diktat und Dokumentsuche werden darin mit Internet heruntergeladen. Die portable Version (.zip, etwa 3,7 GB) entpackst du und legst los: Sie enthält schon LFM3-1.7B (nur Text), Stimme, Diktat und Suche. Bei beiden lädst du E4B, 26B und andere KIs im Programm herunter.",
         faq_5_q: "Welche Grafikkarten funktionieren?",
         faq_5_a: "NVIDIA mit CUDA: getestet, auf einer RTX 5050 mit 8 GB. AMD Radeon, Intel Arc und ältere NVIDIA (GTX 10 und früher): über Vulkan. Ohne eigene Grafikkarte läuft es auf dem Prozessor, Intel oder AMD.",
         faq_6_q: "Wann erscheint die erste öffentliche Version?",
         faq_6_a: "v0.1.1 ist in Vorbereitung und wird hier automatisch verlinkt.",
         cta_title: "Lokale KI ohne Abo für Ihren PC?",
-        cta_desc: "Die erste öffentliche Version (v0.1.1) ist in Vorbereitung: Installer, portable Version und Offline-Paket.",
+        cta_desc: "Die erste öffentliche Version (v0.1.1) ist in Vorbereitung: Installer und portable Version.",
         hf_hub_badge: "GGUF-KATALOG",
         hf_hub_title: "KI-Modellkatalog",
         hf_hub_desc: "GGUF-Dateien auf Hugging Face durchsuchen — inkl. geteilter Modelle und mmproj.",
@@ -4060,17 +3997,17 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         dl_desc: "Windows 10 und 11 (64-Bit). Sobald veröffentlicht, erscheinen die Downloads hier.",
         dl_desc_ready: "Windows 10 und 11 (64-Bit). Release {tag} ({date}).",
         dl_recommended: "EMPFOHLEN • OHNE KI",
-        dl_portable: "PORTABEL • MIT KI",
+        dl_portable: "PORTABEL • MIT KI, OHNE INTERNET",
         dl_installer_title: "Windows-Installer (.exe)",
-        dl_installer_desc: "Installiert mit Verknüpfungen auf Desktop und Startmenü. Ohne KI: Du wählst und lädst sie im Programm.",
+        dl_installer_desc: "Nur das Programm, mit Verknüpfungen auf Desktop und im Startmenü. KI und der Rest werden darin mit Internet heruntergeladen. Etwa 1,1 GB.",
         dl_inst_1: "Prozessor, NVIDIA (CUDA) und Vulkan",
-        dl_inst_2: "Keine KI enthalten",
+        dl_inst_2: "Stimme, Diktat und Suche: ein Knopf in den Einstellungen (etwa 1,3 GB)",
         dl_inst_3: "Saubere Deinstallation, keine Telemetrie",
         dl_portable_title: "Portable Version (.zip)",
-        dl_portable_desc: "Entpacken und loslegen, ohne Installation. Mit zwei KIs, Gemma 4 E4B und 26B, Stimme und Diktat. Etwa 25 GB.",
-        dl_port_1: "Gemma 4 E4B und 26B einsatzbereit",
-        dl_port_2: "Keine Installation",
-        dl_port_3: "Stimme und Diktat inklusive",
+        dl_portable_desc: "Entpacken und loslegen, ohne Installation. KI, Stimme, Diktat und Dokumentsuche sind dabei. Läuft ohne Internet. Etwa 3,7 GB.",
+        dl_port_1: "LFM3-1.7B: nur Text, sieht keine Bilder",
+        dl_port_2: "Stimme, Diktat und Dokumentsuche",
+        dl_port_3: "Andere KIs lädst du im Programm",
         btn_dl_installer: "Bald verfügbar",
         btn_dl_portable: "Bald verfügbar",
         btn_dl_installer_live: "Installer laden (.exe)",
@@ -4082,7 +4019,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         req_min_1: "Windows 10 / 11 (64-Bit)",
         req_min_2: "4-Kern-x64-CPU",
         req_min_3: "16 GB RAM, oder 8 GB mit einer 8-GB-Grafikkarte",
-        req_min_4: "10 GB frei (Installer und eine kleine KI)",
+        req_min_4: "Etwa 5 GB frei für den Start",
         req_rec_label: "EMPFOHLEN",
         req_rec_1: "32 GB RAM und eine 8-GB-Karte",
         req_rec_2: "NVIDIA-Karte ab 8 GB (getestet: RTX 5050)",
@@ -4124,7 +4061,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         c_docs_t: "Dokumente mit Zitaten",
         c_docs_d: "Füge PDF, Word oder Text hinzu und frag. Die Antwort zeigt, aus welcher Stelle sie stammt.",
         c_voice_t: "Sprachausgabe und Diktat lokal",
-        c_voice_d: "Diktat in 10 Sprachen, mitgelieferte Stimme in 9. Chinesisch wird per Knopfdruck installiert.",
+        c_voice_d: "Diktat in 10 Sprachen, Stimme in 9. In der portablen Version enthalten; beim Installer per Knopf in den Einstellungen (etwa 1,3 GB, mit Internet). Piper-Stimmen, auch Chinesisch, haben einen eigenen Knopf (etwa 830 MB).",
         c_vision_t: "Sieht Bilder",
         c_vision_d: "Mit einem Modell mit Bildverständnis: Bild hineinziehen und dazu fragen.",
         c_browser_t: "Eingebauter Browser",
@@ -4153,7 +4090,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         faq_gpu_q: "Brauche ich eine Grafikkarte?",
         faq_gpu_a: "Nein. Ohne eigene Grafikkarte läuft die KI auf dem Prozessor, langsamer. 16 GB RAM reichen für eine kleine KI.",
         faq_off_q: "Läuft es komplett ohne Internet?",
-        faq_off_a: "Ja. Mit der portablen Version oder Installer plus Offline-Paket brauchst du im Alltag kein Internet. Das Netz wird nur für das genutzt, was du anforderst: Websuche, Modelle laden oder Updates prüfen.",
+        faq_off_a: "Ja. Die portable Version ist sofort bereit. Beim Installer lädst du zuerst KI, Stimme, Diktat und Suche herunter. Danach wird das Netz nur für das genutzt, was du verlangst: Websuche, Modelle oder Stimmen laden oder nach Updates suchen.",
         faq_priv_q: "Wohin gehen meine Chats?",
         faq_priv_a: "Sie bleiben in einem Ordner auf deinem Rechner. Die Protokolle enthalten keinen Chattext. Nichts wird nach außen gesendet, außer der Websuche, wenn du sie einschaltest.",
         faq_lic_q: "Unter welcher Lizenz steht es?",
@@ -4161,15 +4098,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         gpu_note_title: "Noch nicht getestet",
         gpu_note_text: "AMD Radeon, Intel Arc und ältere NVIDIA-Karten nutzen Vulkan. Es ist vorbereitet, aber wir haben diese Karten nicht zum Testen. Wenn du eine hast, sag uns, wie es lief.",
         dl_pc_link: "Unsicher, ob dein PC das schafft? Hier prüfen.",
-        dl_offline: "OHNE INTERNET",
-        dl_offline_title: "Offline-Paket (.zip)",
-        dl_offline_desc: "Zum Installieren ohne Internet. In denselben Ordner wie den Installer legen, er entpackt es. Etwa 25 GB.",
-        dl_off_1: "Dieselben zwei KIs",
-        dl_off_2: "Stimme, Diktat und Wörterbücher",
-        dl_off_3: "Zusammen mit dem Installer (.exe)",
-        btn_dl_offline: "Bald verfügbar",
-        btn_dl_offline_live: "Offline-Paket laden",
-        req_min_5: "60 GB frei für die vollständigen Pakete",
+        req_min_5: "Jede größere KI braucht mehr Platz",
         to_top: "Nach oben",
         section_link: "Direktlink zu diesem Abschnitt",
         footer_license: "Freie Software: GPL-3.0 oder neuer",
@@ -4214,7 +4143,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         start_title: "Come Iniziare",
         start_desc: "Nessun account cloud né comandi complessi.",
         step_1_title: "1. Scarica Simplexity",
-        step_1_desc: "Scegli l’installer (senza IA), la versione portatile (con IA) o, per installare senza internet, l’installer più il pacchetto offline.",
+        step_1_desc: "Scegli l’installer, che scarica il resto dentro il programma, o la versione portatile, che ha già un’IA.",
         step_1_link: "Vedi opzioni",
         step_2_title: "2. Scegli un Modello .GGUF",
         step_2_desc: "Scarica da Hugging Face o usa i tuoi file locali.",
@@ -4228,19 +4157,19 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         faq_badge: "FAQ",
         faq_title: "Domande frequenti",
         faq_1_q: "Servono internet, account o abbonamento?",
-        faq_1_a: "No. Tutto funziona offline dopo aver installato app e modello .gguf.",
+        faq_1_a: "Non servono account né abbonamenti. La versione portatile funziona subito senza internet. Con l’installer serve per scaricare IA, voce, dettatura e ricerca nei documenti. Poi funziona offline.",
         faq_2_q: "Cosa gira su una GPU da 8 GB?",
         faq_2_a: "I modelli da 4B a 9B (come Gemma 4 E4B) stanno su una scheda da 8 GB. Con 32 GB di RAM funzionano anche MoE più grandi (26B–35B), divisi tra scheda e RAM, più lentamente.",
         faq_3_q: "Può eliminare file o modificare Windows senza chiedere?",
         faq_3_a: "No. Le modifiche di sistema e le app esterne richiedono approvazione esplicita.",
-        faq_4_q: "Installer, portatile o pacchetto offline?",
-        faq_4_a: "L’installer (.exe) è il più piccolo e non include IA: la scegli dentro il programma. La versione portatile (.zip) non va installata e include Gemma 4 E4B e 26B, voce e dettatura. Il pacchetto offline ha le stesse IA, voce e dizionari: mettilo nella cartella dell’installer, che lo estrae, e installi senza internet. Ciascuno dei due pacchetti pesa circa 25 GB.",
+        faq_4_q: "Installer o versione portatile?",
+        faq_4_a: "L’installer (.exe, circa 1,1 GB) contiene solo il programma: IA, voce, dettatura e ricerca nei documenti si scaricano al suo interno, con internet. La versione portatile (.zip, circa 3,7 GB) si estrae e si usa: ha già LFM3-1.7B, che gestisce solo testo, voce, dettatura e ricerca. In entrambe, E4B, 26B e altre IA si scaricano dentro il programma.",
         faq_5_q: "Quali schede grafiche funzionano?",
         faq_5_a: "NVIDIA con CUDA: provata, su una RTX 5050 da 8 GB. AMD Radeon, Intel Arc e NVIDIA datate (GTX 10 e precedenti): usano Vulkan. Senza scheda dedicata gira sul processore, Intel o AMD.",
         faq_6_q: "Quando esce la prima versione pubblica?",
         faq_6_a: "v0.1.1 è in preparazione e verrà rilevata automaticamente in Scarica.",
         cta_title: "Vuoi un'IA locale senza abbonamenti?",
-        cta_desc: "La prima versione pubblica (v0.1.1) è in preparazione: installer, versione portatile e pacchetto offline.",
+        cta_desc: "La prima versione pubblica (v0.1.1) è in preparazione: installer e versione portatile.",
         hf_hub_badge: "CATALOGO GGUF",
         hf_hub_title: "Catalogo Modelli IA",
         hf_hub_desc: "Cerca file .gguf su Hugging Face con supporto a modelli divisi e mmproj.",
@@ -4311,17 +4240,17 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         dl_desc: "Compatibile con Windows 10 e 11 (64-bit). Disponibile alla prima release GitHub.",
         dl_desc_ready: "Compatibile con Windows 10 e 11 (64-bit). Release {tag} ({date}).",
         dl_recommended: "CONSIGLIATO • SENZA IA",
-        dl_portable: "PORTATILE • CON IA",
+        dl_portable: "PORTATILE • CON IA, SENZA INTERNET",
         dl_installer_title: "Installer Windows (.exe)",
-        dl_installer_desc: "Si installa con collegamenti sul Desktop e nel menu Start. Nessuna IA inclusa: la scegli e scarichi dal programma.",
+        dl_installer_desc: "Solo il programma, con collegamenti sul Desktop e nel menu Start. L’IA e il resto si scaricano al suo interno, con internet. Circa 1,1 GB.",
         dl_inst_1: "Processore, NVIDIA (CUDA) e Vulkan",
-        dl_inst_2: "Nessuna IA inclusa",
+        dl_inst_2: "Voce, dettatura e ricerca: un pulsante nelle Impostazioni (circa 1,3 GB)",
         dl_inst_3: "Disinstallazione pulita, senza telemetria",
         dl_portable_title: "Versione Portatile (.zip)",
-        dl_portable_desc: "Estrai e usa, senza installare. Con due IA, Gemma 4 E4B e 26B, voce e dettatura. Circa 25 GB.",
-        dl_port_1: "Gemma 4 E4B e 26B pronte all’uso",
-        dl_port_2: "Nessuna installazione",
-        dl_port_3: "Voce e dettatura incluse",
+        dl_portable_desc: "Estrai e usa, senza installare. IA, voce, dettatura e ricerca nei documenti incluse. Funziona senza internet. Circa 3,7 GB.",
+        dl_port_1: "LFM3-1.7B: solo testo, non vede le immagini",
+        dl_port_2: "Voce, dettatura e ricerca nei documenti",
+        dl_port_3: "Altre IA si scaricano nel programma",
         btn_dl_installer: "Disponibile a breve",
         btn_dl_portable: "Disponibile a breve",
         btn_dl_installer_live: "Scarica Installer (.exe)",
@@ -4333,7 +4262,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         req_min_1: "Windows 10 / 11 (64-bit)",
         req_min_2: "CPU x64 quad-core",
         req_min_3: "16 GB di RAM, oppure 8 GB con una scheda grafica da 8 GB",
-        req_min_4: "10 GB liberi (installer e una IA piccola)",
+        req_min_4: "Circa 5 GB liberi per iniziare",
         req_rec_label: "CONSIGLIATO",
         req_rec_1: "32 GB di RAM e scheda da 8 GB",
         req_rec_2: "Scheda NVIDIA da 8 GB o più (provata: RTX 5050)",
@@ -4375,7 +4304,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         c_docs_t: "Documenti con citazioni",
         c_docs_d: "Aggiungi PDF, Word o testo e chiedi. La risposta mostra da quale parte del documento viene.",
         c_voice_t: "Voce e dettatura sul PC",
-        c_voice_d: "Dettatura in 10 lingue e voce inclusa in 9. Il cinese si installa con un pulsante.",
+        c_voice_d: "Dettatura in 10 lingue e voce in 9. Sono nella versione portatile; con l’installer, si aggiungono con un pulsante nelle Impostazioni (circa 1,3 GB, con internet). Le voci Piper, cinese incluso, hanno un altro pulsante (circa 830 MB).",
         c_vision_t: "Vede le immagini",
         c_vision_d: "Con un modello con visione, trascina un’immagine e fai domande.",
         c_browser_t: "Browser integrato",
@@ -4404,7 +4333,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         faq_gpu_q: "Serve una scheda grafica?",
         faq_gpu_a: "No. Senza scheda dedicata l’IA gira sul processore, più lentamente. Con 16 GB di RAM va bene un’IA piccola.",
         faq_off_q: "Funziona al 100% senza internet?",
-        faq_off_a: "Sì. Con la versione portatile, o installer più pacchetto offline, non serve internet nell’uso quotidiano. La rete si usa solo per ciò che chiedi: ricerca web, scaricare modelli o cercare aggiornamenti.",
+        faq_off_a: "Sì. La versione portatile è già pronta. Con l’installer, scarica prima IA, voce, dettatura e ricerca. Poi la rete si usa solo per ciò che chiedi: ricerca web, scaricare modelli o voci, o cercare aggiornamenti.",
         faq_priv_q: "Dove finiscono le mie conversazioni?",
         faq_priv_a: "Restano in una cartella del tuo computer. I registri del programma non conservano il testo. Nulla viene inviato fuori, salvo la ricerca web quando la attivi.",
         faq_lic_q: "Qual è la licenza?",
@@ -4412,15 +4341,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         gpu_note_title: "Non ancora provato",
         gpu_note_text: "AMD Radeon, Intel Arc e le NVIDIA datate usano Vulkan. È pronto, ma non abbiamo quelle schede per provarlo. Se ne hai una, raccontaci com’è andata.",
         dl_pc_link: "Non sai se il tuo PC ce la fa? Controlla qui.",
-        dl_offline: "SENZA INTERNET",
-        dl_offline_title: "Pacchetto offline (.zip)",
-        dl_offline_desc: "Per installare senza internet. Mettilo nella stessa cartella dell’installer, che lo estrae. Circa 25 GB.",
-        dl_off_1: "Le stesse due IA",
-        dl_off_2: "Voce, dettatura e dizionari",
-        dl_off_3: "Si usa con l’installer (.exe)",
-        btn_dl_offline: "Disponibile presto",
-        btn_dl_offline_live: "Scarica il pacchetto offline",
-        req_min_5: "60 GB liberi per i pacchetti completi",
+        req_min_5: "Ogni IA più grande richiede altro spazio",
         to_top: "Torna su",
         section_link: "Link diretto a questa sezione",
         footer_license: "Software libero: GPL-3.0 o successiva",
@@ -4465,7 +4386,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         start_title: "如何开始使用",
         start_desc: "无需云账号与复杂命令行。",
         step_1_title: "1. 下载 Simplexity",
-        step_1_desc: "选择安装程序（不含 AI）、便携版（含 AI），或为离线安装准备安装程序加离线包。",
+        step_1_desc: "选择安装程序（其余内容在程序内下载），或已自带 AI 的便携版。",
         step_1_link: "查看下载",
         step_2_title: "2. 选择 .GGUF 模型",
         step_2_desc: "从 Hugging Face 目录直接下载或放入已有模型。",
@@ -4479,19 +4400,19 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         faq_badge: "常见问题",
         faq_title: "常见问题解答",
         faq_1_q: "需要联网、账号或订阅吗？",
-        faq_1_a: "不需要。安装程序与 .gguf 模型后即可全程离线使用。",
+        faq_1_a: "不需要账号或订阅。便携版开箱即可离线使用。安装程序版需要联网下载 AI、语音、听写和文档搜索，之后即可离线使用。",
         faq_2_q: "8 GB 显卡能运行什么模型？",
         faq_2_a: "4B 到 9B 的模型（如 Gemma 4 E4B）能装进 8 GB 显卡。有 32 GB 内存时，更大的 MoE 模型（26B 到 35B）也能在显卡和内存间分担运行，只是更慢。",
         faq_3_q: "助手会未经允许删除文件或修改系统吗？",
         faq_3_a: "不会。系统更改及外部应用调用均需明确批准。",
-        faq_4_q: "安装程序、便携版还是离线包？",
-        faq_4_a: "安装程序（.exe）最小，不含 AI，可在程序内选择。便携版（.zip）无需安装，自带 Gemma 4 E4B 和 26B、语音和听写。离线包含相同的 AI、语音和词典：放到安装程序所在文件夹，安装程序会解压它，即可离线安装。后两者各约 25 GB。",
+        faq_4_q: "安装程序还是便携版？",
+        faq_4_a: "安装程序（.exe，约 1.1 GB）只包含程序：AI、语音、听写和文档搜索要在程序内联网下载。便携版（.zip，约 3.7 GB）解压即用：已带只处理文字的 LFM3-1.7B，以及语音、听写和文档搜索。两种版本都可在程序内下载 E4B、26B 和其他 AI。",
         faq_5_q: "支持哪些显卡？",
         faq_5_a: "NVIDIA（CUDA）：已在 8 GB 的 RTX 5050 上测试。AMD Radeon、Intel Arc 和较旧的 NVIDIA（GTX 10 系及更早）使用 Vulkan。没有独立显卡时用处理器运行，Intel 或 AMD 均可。",
         faq_6_q: "首个公开版本何时发布？",
         faq_6_a: "v0.1.1 准备中，发布后下载页将自动显示直链。",
         cta_title: "想要无需订阅的本地 AI 助手？",
-        cta_desc: "首个公开版本（v0.1.1）正在准备中：安装程序、便携版和离线包。",
+        cta_desc: "首个公开版本（v0.1.1）正在准备中：安装程序和便携版。",
         hf_hub_badge: "GGUF 目录",
         hf_hub_title: "AI 模型目录",
         hf_hub_desc: "直接搜索 Hugging Face 的 .gguf 文件，支持分卷识别与 mmproj 分离。",
@@ -4562,17 +4483,17 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         dl_desc: "支持 Windows 10 / 11 (64位)，首个 GitHub Release 发布后即显示下载。",
         dl_desc_ready: "支持 Windows 10 / 11 (64位)。已检测到版本 {tag}（{date}）。",
         dl_recommended: "推荐 • 不含 AI",
-        dl_portable: "便携版 • 含 AI",
+        dl_portable: "便携版 • 自带 AI，无需联网",
         dl_installer_title: "Windows 安装程序 (.exe)",
-        dl_installer_desc: "安装后在桌面和开始菜单创建快捷方式。不含任何 AI，可在程序内挑选下载。",
+        dl_installer_desc: "只含程序，并在桌面和开始菜单创建快捷方式。AI 等内容在程序内联网下载。约 1.1 GB。",
         dl_inst_1: "处理器、NVIDIA（CUDA）和 Vulkan",
-        dl_inst_2: "不含 AI",
+        dl_inst_2: "语音、听写和文档搜索：在设置中一键安装（约 1.3 GB）",
         dl_inst_3: "卸载干净，无遥测",
         dl_portable_title: "便携版 (.zip)",
-        dl_portable_desc: "解压即用，无需安装。自带两个 AI：Gemma 4 E4B 和 26B，以及语音和听写。约 25 GB。",
-        dl_port_1: "Gemma 4 E4B 和 26B 开箱即用",
-        dl_port_2: "无需安装",
-        dl_port_3: "含语音和听写",
+        dl_portable_desc: "解压即用，无需安装。自带 AI、语音、听写和文档搜索。无需联网。约 3.7 GB。",
+        dl_port_1: "LFM3-1.7B：只处理文字，不能看图",
+        dl_port_2: "语音、听写和文档搜索",
+        dl_port_3: "其他 AI 可在程序内下载",
         btn_dl_installer: "即将发布",
         btn_dl_portable: "即将发布",
         btn_dl_installer_live: "下载安装程序 (.exe)",
@@ -4584,7 +4505,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         req_min_1: "Windows 10 / 11 (64位)",
         req_min_2: "4 核 x64 CPU",
         req_min_3: "16 GB 内存，或 8 GB 内存加 8 GB 显卡",
-        req_min_4: "10 GB 可用空间（安装程序加一个小型 AI）",
+        req_min_4: "起步约需 5 GB 可用空间",
         req_rec_label: "推荐配置",
         req_rec_1: "32 GB 内存加 8 GB 显卡",
         req_rec_2: "8 GB 以上的 NVIDIA 显卡（已测试：RTX 5050）",
@@ -4626,7 +4547,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         c_docs_t: "带引用的文档问答",
         c_docs_d: "添加 PDF、Word 或文本后提问，回答会标明出自文档的哪一部分。",
         c_voice_t: "本地语音与听写",
-        c_voice_d: "听写支持 10 种语言，内置朗读语音支持 9 种；中文语音一键安装。",
+        c_voice_d: "支持 10 种语言听写、9 种语言朗读。便携版自带；安装程序版在设置中一键安装（约 1.3 GB，需联网）。Piper 语音（含中文）另有一个安装按钮（约 830 MB）。",
         c_vision_t: "能看图",
         c_vision_d: "使用带视觉能力的模型时，拖入图片即可提问。",
         c_browser_t: "内置浏览器",
@@ -4655,7 +4576,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         faq_gpu_q: "需要显卡吗？",
         faq_gpu_a: "不需要。没有独立显卡时 AI 用处理器运行，速度慢一些。16 GB 内存即可运行小型 AI。",
         faq_off_q: "能完全离线使用吗？",
-        faq_off_a: "能。用便携版，或安装程序加离线包，日常使用无需联网。只有你主动要求时才用网络：网页搜索、下载模型或检查更新。",
+        faq_off_a: "可以。便携版开箱即用。安装程序版请先下载 AI、语音、听写和文档搜索。之后只有在你要求时才用网络：网页搜索、下载模型或语音、检查更新。",
         faq_priv_q: "我的对话去哪儿了？",
         faq_priv_a: "保存在你电脑上的一个文件夹里。程序日志不记录对话内容。除了你打开网页搜索时，不会向外发送任何内容。",
         faq_lic_q: "采用什么许可证？",
@@ -4663,15 +4584,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         gpu_note_title: "尚未测试",
         gpu_note_text: "AMD Radeon、Intel Arc 和较旧的 NVIDIA 显卡使用 Vulkan。功能已备好，但我们没有这些显卡可测试。如果你有，欢迎告诉我们使用情况。",
         dl_pc_link: "不确定电脑带不带得动？点这里看看。",
-        dl_offline: "无需联网",
-        dl_offline_title: "离线包 (.zip)",
-        dl_offline_desc: "用于离线安装。放到安装程序所在的文件夹，安装程序会解压它。约 25 GB。",
-        dl_off_1: "同样的两个 AI",
-        dl_off_2: "语音、听写和词典",
-        dl_off_3: "需配合安装程序（.exe）",
-        btn_dl_offline: "即将推出",
-        btn_dl_offline_live: "下载离线包",
-        req_min_5: "完整包需 60 GB 可用空间",
+        req_min_5: "更大的 AI 需要更多空间",
         to_top: "返回顶部",
         section_link: "本节的直接链接",
         footer_license: "自由软件：GPL-3.0 或更高版本",
@@ -4716,7 +4629,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         start_title: "はじめ方",
         start_desc: "アカウントや複雑なコマンドは不要です。",
         step_1_title: "1. Simplexityを入手",
-        step_1_desc: "インストーラー（AIなし）、ポータブル版（AI入り）、ネットなしで入れるならインストーラーとオフラインパックを選びます。",
+        step_1_desc: "残りをアプリ内でダウンロードするインストーラーか、最初からAIが入っているポータブル版を選びます。",
         step_1_link: "ダウンロードを見る",
         step_2_title: "2. .GGUFモデルを選択",
         step_2_desc: "Hugging Faceから取得するか手持ちファイルを使用。",
@@ -4730,19 +4643,19 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         faq_badge: "FAQ",
         faq_title: "よくある質問",
         faq_1_q: "ネットやアカウント、サブスクは必要ですか？",
-        faq_1_a: "いいえ。.gguf配置後は完全オフラインで利用できます。",
+        faq_1_a: "アカウントもサブスクリプションも不要です。ポータブル版はすぐにオフラインで使えます。インストーラー版は、AI、音声、音声入力、文書検索のダウンロードにネットが必要です。その後はオフラインで使えます。",
         faq_2_q: "8 GB GPUで何が動きますか？",
         faq_2_a: "4B～9Bのモデル（Gemma 4 E4Bなど）は8GBのグラフィックボードに収まります。RAMが32GBあれば、より大きいMoEモデル（26B～35B）もボードとRAMに分けて動きます（速度は落ちます）。",
         faq_3_q: "確認なしでファイル削除や設定変更をしますか？",
         faq_3_a: "いいえ。変更操作や外部連携には明示的な承認が必要です。",
-        faq_4_q: "インストーラー、ポータブル版、オフラインパックのどれ？",
-        faq_4_a: "インストーラー（.exe）は最も小さく、AIは入っていません。アプリ内で選びます。ポータブル版（.zip）はインストール不要で、Gemma 4 E4Bと26B、音声と音声入力が入っています。オフラインパックは同じAIと音声、辞書入りで、インストーラーと同じフォルダーに置くと展開され、ネットなしで入れられます。後の2つは各約25GBです。",
+        faq_4_q: "インストーラーとポータブル版、どちら？",
+        faq_4_a: "インストーラー（.exe、約1.1GB）はアプリだけです。AI、音声、音声入力、文書検索は、アプリ内でネットからダウンロードします。ポータブル版（.zip、約3.7GB）は展開するだけで使えます。テキスト専用のLFM3-1.7B、音声、音声入力、文書検索が入っています。どちらも、E4B、26Bなどのほかのモデルはアプリ内でダウンロードします。",
         faq_5_q: "どのグラフィックボードが使える？",
         faq_5_a: "NVIDIA（CUDA）は8GBのRTX 5050で動作確認済み。AMD Radeon、Intel Arc、古いNVIDIA（GTX 10以前）はVulkanを使います。専用ボードがなければ、IntelまたはAMDのCPUで動きます。",
         faq_6_q: "初回公開はいつですか？",
         faq_6_a: "v0.1.1準備中です。公開後に自動でダウンロードボタンが有効になります。",
         cta_title: "サブスク不要のローカルAIをPCに",
-        cta_desc: "最初の公開版（v0.1.1）を準備中です。インストーラー、ポータブル版、オフラインパックがあります。",
+        cta_desc: "最初の公開版（v0.1.1）を準備中です。インストーラーとポータブル版があります。",
         hf_hub_badge: "GGUF カタログ",
         hf_hub_title: "AIモデルカタログ",
         hf_hub_desc: "分割GGUFとmmproj分離に対応したHugging Face検索。",
@@ -4813,17 +4726,17 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         dl_desc: "Windows 10 / 11 (64-bit) 対応。初回リリース公開後に利用可能になります。",
         dl_desc_ready: "Windows 10 / 11 (64-bit) 対応。{tag}（{date}）。",
         dl_recommended: "おすすめ • AIなし",
-        dl_portable: "ポータブル • AI入り",
+        dl_portable: "ポータブル • AI入り、ネット不要",
         dl_installer_title: "Windows インストーラー (.exe)",
-        dl_installer_desc: "デスクトップとスタートメニューにショートカットを作ってインストールします。AIは入っておらず、アプリ内で選んでダウンロードします。",
+        dl_installer_desc: "アプリだけをインストールし、デスクトップとスタートメニューにショートカットを作ります。AIなどはアプリ内でネットからダウンロードします。約1.1GB。",
         dl_inst_1: "CPU、NVIDIA（CUDA）、Vulkan",
-        dl_inst_2: "AIは含まれません",
+        dl_inst_2: "音声、音声入力、文書検索：設定のボタンで追加（約1.3GB）",
         dl_inst_3: "きれいに削除でき、テレメトリなし",
         dl_portable_title: "ポータブル版 (.zip)",
-        dl_portable_desc: "展開するだけで使えます。Gemma 4 E4Bと26Bの2つのAI、音声と音声入力入り。約25GB。",
-        dl_port_1: "Gemma 4 E4Bと26Bがすぐ使える",
-        dl_port_2: "インストール不要",
-        dl_port_3: "音声と音声入力つき",
+        dl_portable_desc: "展開するだけで使えます。AI、音声、音声入力、文書検索入り。ネットなしで動きます。約3.7GB。",
+        dl_port_1: "LFM3-1.7B：テキスト専用、画像は見られません",
+        dl_port_2: "音声、音声入力、文書検索",
+        dl_port_3: "ほかのAIはアプリ内でダウンロード",
         btn_dl_installer: "近日公開",
         btn_dl_portable: "近日公開",
         btn_dl_installer_live: "インストーラーをDL (.exe)",
@@ -4835,7 +4748,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         req_min_1: "Windows 10 / 11 (64-bit)",
         req_min_2: "4コア x64 CPU",
         req_min_3: "RAM 16GB、または8GBのグラフィックボードとRAM 8GB",
-        req_min_4: "空き10GB（インストーラーと小さなAI1つ）",
+        req_min_4: "始めるには約5GBの空き",
         req_rec_label: "推奨環境",
         req_rec_1: "RAM 32GBと8GBのボード",
         req_rec_2: "8GB以上のNVIDIAボード（確認済み：RTX 5050）",
@@ -4877,7 +4790,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         c_docs_t: "出典付きの文書検索",
         c_docs_d: "PDFやWord、テキストを追加して質問すると、答えの出どころが分かります。",
         c_voice_t: "PC内で音声と音声入力",
-        c_voice_d: "音声入力は10言語、読み上げは標準で9言語。中国語はボタン一つで追加できます。",
+        c_voice_d: "10言語の音声入力と9言語の読み上げ。ポータブル版には入っています。インストーラー版は設定のボタンで追加します（約1.3GB、ネットが必要）。中国語を含むPiper音声は別のボタンで追加します（約830MB）。",
         c_vision_t: "画像が分かる",
         c_vision_d: "画像に対応したモデルなら、画像をドロップして質問できます。",
         c_browser_t: "内蔵ブラウザー",
@@ -4906,7 +4819,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         faq_gpu_q: "グラフィックボードは必要？",
         faq_gpu_a: "いいえ。専用ボードがなくてもCPUで動きます（速度は落ちます）。RAM 16GBで小さなAIなら使えます。",
         faq_off_q: "ネットなしで完全に使える？",
-        faq_off_a: "はい。ポータブル版、またはインストーラーとオフラインパックなら、普段はネット不要です。通信するのは、ウェブ検索、モデルのダウンロード、更新の確認など、頼んだときだけです。",
+        faq_off_a: "はい。ポータブル版はそのまま使えます。インストーラー版は、まずAI、音声、音声入力、文書検索をダウンロードします。その後、通信するのは、Web検索、モデルや音声のダウンロード、更新確認など、指示したときだけです。",
         faq_priv_q: "会話はどこに行くの？",
         faq_priv_a: "パソコン内のフォルダーに保存されます。アプリのログに会話の本文は残りません。ウェブ検索をオンにした場合を除き、外部には何も送られません。",
         faq_lic_q: "ライセンスは？",
@@ -4914,15 +4827,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         gpu_note_title: "未検証",
         gpu_note_text: "AMD Radeon、Intel Arc、古いNVIDIAはVulkanを使います。準備はできていますが、試せるボードが手元にありません。お持ちの方は結果を教えてください。",
         dl_pc_link: "PCで動くか分からない？ここで確認。",
-        dl_offline: "ネット不要",
-        dl_offline_title: "オフラインパック (.zip)",
-        dl_offline_desc: "ネットなしで入れるためのものです。インストーラーと同じフォルダーに置くと展開されます。約25GB。",
-        dl_off_1: "同じ2つのAI",
-        dl_off_2: "音声・音声入力・辞書",
-        dl_off_3: "インストーラー（.exe）と一緒に使います",
-        btn_dl_offline: "近日公開",
-        btn_dl_offline_live: "オフラインパックをダウンロード",
-        req_min_5: "全部入りパックには空き60GB",
+        req_min_5: "大きいAIにはさらに空き容量が必要",
         to_top: "ページの先頭へ",
         section_link: "この項目への直接リンク",
         footer_license: "自由ソフトウェア：GPL-3.0以降",
@@ -4967,7 +4872,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         start_title: "시작하기",
         start_desc: "클라우드 가입이나 복잡한 명령어가 필요 없습니다.",
         step_1_title: "1. Simplexity 다운로드",
-        step_1_desc: "설치 프로그램(AI 미포함), 포터블(AI 포함), 또는 인터넷 없이 설치하려면 설치 프로그램과 오프라인 팩을 고르세요.",
+        step_1_desc: "나머지를 앱에서 내려받는 설치 프로그램이나, AI가 이미 들어 있는 포터블을 고르세요.",
         step_1_link: "다운로드 옵션",
         step_2_title: "2. .GGUF 모델 선택",
         step_2_desc: "Hugging Face에서 직접 받거나 보유 모델을 사용하세요.",
@@ -4981,19 +4886,19 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         faq_badge: "FAQ",
         faq_title: "자주 묻는 질문",
         faq_1_q: "인터넷, 계정, 구독이 필요한가요?",
-        faq_1_a: "아니요. 앱과 .gguf 모델만 있으면 완전 오프라인으로 작동합니다.",
+        faq_1_a: "계정이나 구독이 필요 없습니다. 포터블은 바로 오프라인으로 작동합니다. 설치 프로그램은 AI, 음성, 받아쓰기, 문서 검색을 내려받을 때 인터넷이 필요합니다. 그 뒤에는 오프라인으로 작동합니다.",
         faq_2_q: "8 GB GPU에서 무엇을 돌릴 수 있나요?",
         faq_2_a: "4B~9B 모델(Gemma 4 E4B 등)은 8GB 그래픽 카드에 들어갑니다. RAM이 32GB면 더 큰 MoE 모델(26B~35B)도 카드와 RAM에 나눠 돌아가지만 느려집니다.",
         faq_3_q: "확인 없이 파일을 삭제하거나 Windows를 변경하나요?",
         faq_3_a: "아니요. 시스템 변경과 외부 앱 연동에는 명시적 승인이 필요합니다.",
-        faq_4_q: "설치 프로그램, 포터블, 오프라인 팩 중 무엇을?",
-        faq_4_a: "설치 프로그램(.exe)은 가장 작고 AI가 들어 있지 않아 앱 안에서 고릅니다. 포터블(.zip)은 설치 없이 쓰며 Gemma 4 E4B와 26B, 음성과 받아쓰기가 들어 있습니다. 오프라인 팩에는 같은 AI와 음성, 사전이 있어 설치 프로그램 폴더에 두면 압축을 풀어 인터넷 없이 설치합니다. 두 팩은 각각 약 25GB입니다.",
+        faq_4_q: "설치 프로그램과 포터블 중 무엇을?",
+        faq_4_a: "설치 프로그램(.exe, 약 1.1GB)에는 앱만 들어 있습니다. AI, 음성, 받아쓰기, 문서 검색은 앱 안에서 인터넷으로 내려받습니다. 포터블(.zip, 약 3.7GB)은 압축만 풀면 씁니다. 텍스트만 처리하는 LFM3-1.7B, 음성, 받아쓰기, 문서 검색이 들어 있습니다. 둘 다 E4B, 26B 등 다른 AI는 앱 안에서 내려받습니다.",
         faq_5_q: "어떤 그래픽 카드를 쓸 수 있나요?",
         faq_5_a: "NVIDIA(CUDA)는 8GB RTX 5050에서 테스트했습니다. AMD Radeon, Intel Arc, 구형 NVIDIA(GTX 10 이하)는 Vulkan을 씁니다. 전용 카드가 없으면 Intel 또는 AMD 프로세서에서 실행됩니다.",
         faq_6_q: "첫 공개 버전은 언제 나오나요?",
         faq_6_a: "v0.1.1 준비 중이며 출시 시 다운로드 탭에서 자동 감지됩니다.",
         cta_title: "구독 없는 내 PC용 로컬 AI를 원하시나요?",
-        cta_desc: "첫 공개 버전(v0.1.1)을 준비 중입니다. 설치 프로그램, 포터블 버전, 오프라인 팩이 나옵니다.",
+        cta_desc: "첫 공개 버전(v0.1.1)을 준비 중입니다. 설치 프로그램과 포터블 버전이 나옵니다.",
         hf_hub_badge: "GGUF 카탈로그",
         hf_hub_title: "AI 모델 카탈로그",
         hf_hub_desc: "분할 GGUF 및 mmproj 분리를 지원하는 Hugging Face 검색.",
@@ -5064,17 +4969,17 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         dl_desc: "Windows 10 / 11 (64비트) 지원. 첫 릴리스 공개 후 여기서 받을 수 있습니다.",
         dl_desc_ready: "Windows 10 / 11 (64비트) 지원. {tag} ({date}).",
         dl_recommended: "추천 • AI 미포함",
-        dl_portable: "포터블 • AI 포함",
+        dl_portable: "포터블 • AI 포함, 인터넷 불필요",
         dl_installer_title: "Windows 설치 프로그램 (.exe)",
-        dl_installer_desc: "바탕 화면과 시작 메뉴에 바로 가기를 만들어 설치합니다. AI는 들어 있지 않으며 앱에서 골라 내려받습니다.",
+        dl_installer_desc: "앱만 설치하고 바탕 화면과 시작 메뉴에 바로 가기를 만듭니다. AI 등은 앱 안에서 인터넷으로 내려받습니다. 약 1.1GB.",
         dl_inst_1: "프로세서, NVIDIA(CUDA), Vulkan",
-        dl_inst_2: "AI 미포함",
+        dl_inst_2: "음성, 받아쓰기, 문서 검색: 설정의 버튼 하나(약 1.3GB)",
         dl_inst_3: "깔끔한 제거, 원격 수집 없음",
         dl_portable_title: "포터블 버전 (.zip)",
-        dl_portable_desc: "압축을 풀면 바로 사용합니다. Gemma 4 E4B와 26B 두 AI, 음성, 받아쓰기 포함. 약 25GB.",
-        dl_port_1: "Gemma 4 E4B와 26B 바로 사용",
-        dl_port_2: "설치 불필요",
-        dl_port_3: "음성·받아쓰기 포함",
+        dl_portable_desc: "압축을 풀면 바로 씁니다. AI, 음성, 받아쓰기, 문서 검색이 들어 있습니다. 인터넷 없이 작동합니다. 약 3.7GB.",
+        dl_port_1: "LFM3-1.7B: 텍스트 전용, 이미지는 못 봅니다",
+        dl_port_2: "음성, 받아쓰기, 문서 검색",
+        dl_port_3: "다른 AI는 앱에서 내려받기",
         btn_dl_installer: "출시 예정",
         btn_dl_portable: "출시 예정",
         btn_dl_installer_live: "설치 파일 다운로드 (.exe)",
@@ -5086,7 +4991,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         req_min_1: "Windows 10 / 11 (64비트)",
         req_min_2: "쿼드코어 x64 CPU",
         req_min_3: "RAM 16GB, 또는 8GB 그래픽 카드와 RAM 8GB",
-        req_min_4: "여유 10GB (설치 프로그램과 작은 AI 하나)",
+        req_min_4: "시작하려면 약 5GB의 여유 공간",
         req_rec_label: "권장 사양",
         req_rec_1: "RAM 32GB와 8GB 카드",
         req_rec_2: "8GB 이상 NVIDIA 카드 (테스트: RTX 5050)",
@@ -5128,7 +5033,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         c_docs_t: "출처가 표시되는 문서 검색",
         c_docs_d: "PDF, Word, 텍스트를 추가하고 물어보면 답이 문서의 어느 부분에서 왔는지 보여 줍니다.",
         c_voice_t: "PC에서 음성과 받아쓰기",
-        c_voice_d: "받아쓰기는 10개 언어, 기본 음성은 9개 언어. 중국어는 버튼 하나로 설치합니다.",
+        c_voice_d: "10개 언어 받아쓰기와 9개 언어 음성. 포터블에는 들어 있고, 설치 프로그램은 설정의 버튼으로 받습니다(약 1.3GB, 인터넷 필요). 중국어를 포함한 Piper 음성은 별도 버튼으로 받습니다(약 830MB).",
         c_vision_t: "이미지 이해",
         c_vision_d: "비전을 지원하는 모델이라면 이미지를 끌어다 놓고 물어보세요.",
         c_browser_t: "내장 브라우저",
@@ -5157,7 +5062,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         faq_gpu_q: "그래픽 카드가 꼭 필요한가요?",
         faq_gpu_a: "아니요. 전용 카드가 없으면 프로세서에서 느리게 실행됩니다. RAM 16GB면 작은 AI를 쓸 수 있습니다.",
         faq_off_q: "인터넷 없이도 완전히 작동하나요?",
-        faq_off_a: "네. 포터블 버전이나 설치 프로그램+오프라인 팩이면 평소에는 인터넷이 필요 없습니다. 웹 검색, 모델 다운로드, 업데이트 확인처럼 요청할 때만 네트워크를 씁니다.",
+        faq_off_a: "네. 포터블은 바로 쓸 수 있습니다. 설치 프로그램은 먼저 AI, 음성, 받아쓰기, 문서 검색을 내려받으세요. 그 뒤에는 웹 검색, 모델이나 음성 내려받기, 업데이트 확인처럼 요청할 때만 네트워크를 씁니다.",
         faq_priv_q: "내 대화는 어디로 가나요?",
         faq_priv_a: "내 컴퓨터의 폴더에 남습니다. 앱 로그에는 대화 내용이 저장되지 않습니다. 웹 검색을 켠 경우 외에는 밖으로 보내지 않습니다.",
         faq_lic_q: "라이선스는 무엇인가요?",
@@ -5165,15 +5070,7 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         gpu_note_title: "아직 테스트 전",
         gpu_note_text: "AMD Radeon, Intel Arc, 구형 NVIDIA 카드는 Vulkan을 사용합니다. 준비는 되어 있지만 시험해 볼 카드가 없습니다. 카드가 있다면 결과를 알려 주세요.",
         dl_pc_link: "내 PC로 될지 모르겠나요? 여기서 확인하세요.",
-        dl_offline: "인터넷 불필요",
-        dl_offline_title: "오프라인 팩 (.zip)",
-        dl_offline_desc: "인터넷 없이 설치할 때 씁니다. 설치 프로그램과 같은 폴더에 두면 압축을 풀어 줍니다. 약 25GB.",
-        dl_off_1: "동일한 AI 두 개",
-        dl_off_2: "음성, 받아쓰기, 사전",
-        dl_off_3: "설치 프로그램(.exe)과 함께 사용",
-        btn_dl_offline: "곧 제공",
-        btn_dl_offline_live: "오프라인 팩 다운로드",
-        req_min_5: "전체 팩은 여유 60GB",
+        req_min_5: "더 큰 AI는 공간이 더 필요합니다",
         to_top: "맨 위로",
         section_link: "이 섹션 바로 가기 링크",
         footer_license: "자유 소프트웨어: GPL-3.0 이상",
@@ -5654,13 +5551,14 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
        ========================================================================= */
     let releaseChecked = false;
     let latestReleaseData = null;
+    // The GitHub release only carries the portable without AI (2 GiB per-file limit). The one with AI is hosted elsewhere:
+    // fill in its https address to enable the button once the release is out.
+    const AI_PORTABLE_URL = '';
 
     function applyReleaseToUI(rel) {
       if (!rel || !Array.isArray(rel.assets)) return;
       const exeAsset = rel.assets.find(a => /\.exe$/i.test(a.name || ''));
-      const zipAsset = rel.assets.find(a => /portable.*\.zip$/i.test(a.name || ''));
-      const offlineAsset = rel.assets.find(a => /offline.*\.zip$/i.test(a.name || ''));
-      if (!exeAsset && !zipAsset && !offlineAsset) return;
+      if (!exeAsset) return;
 
       const tag = rel.tag_name || 'v0.1.1';
       document.getElementById('dlStatusText').textContent = fmt('dl_section_ready', { tag });
@@ -5673,26 +5571,17 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
         allLink.querySelector('span').textContent = t('dl_all_releases_live');
       }
 
-      if (exeAsset) {
-        const btn = document.getElementById('dlInstallerBtn');
-        btn.href = safeHttpsUrl(exeAsset.browser_download_url);
-        btn.removeAttribute('aria-disabled');
-        document.getElementById('dlInstallerLabel').textContent = t('btn_dl_installer_live');
-        document.getElementById('dlInstallerMeta').textContent = `${exeAsset.name} • ${formatBytes(exeAsset.size)}`;
-      }
-      if (offlineAsset) {
-        const btn = document.getElementById('dlOfflineBtn');
-        btn.href = safeHttpsUrl(offlineAsset.browser_download_url);
-        btn.removeAttribute('aria-disabled');
-        document.getElementById('dlOfflineLabel').textContent = t('btn_dl_offline_live');
-        document.getElementById('dlOfflineMeta').textContent = `${offlineAsset.name} • ${formatBytes(offlineAsset.size)}`;
-      }
-      if (zipAsset) {
-        const btn = document.getElementById('dlPortableBtn');
-        btn.href = safeHttpsUrl(zipAsset.browser_download_url);
-        btn.removeAttribute('aria-disabled');
+      const btn = document.getElementById('dlInstallerBtn');
+      btn.href = safeHttpsUrl(exeAsset.browser_download_url);
+      btn.removeAttribute('aria-disabled');
+      document.getElementById('dlInstallerLabel').textContent = t('btn_dl_installer_live');
+      document.getElementById('dlInstallerMeta').textContent = `${exeAsset.name} • ${formatBytes(exeAsset.size)}`;
+
+      if (AI_PORTABLE_URL) {
+        const aiBtn = document.getElementById('dlPortableBtn');
+        aiBtn.href = safeHttpsUrl(AI_PORTABLE_URL);
+        aiBtn.removeAttribute('aria-disabled');
         document.getElementById('dlPortableLabel').textContent = t('btn_dl_portable_live');
-        document.getElementById('dlPortableMeta').textContent = `${zipAsset.name} • ${formatBytes(zipAsset.size)}`;
       }
     }
 
@@ -5722,7 +5611,8 @@ Obrigado por utilizares o projeto, partilhares ideias e ajudares a melhorá-lo.<
       { id: 'unsloth/gemma-4-26B-A4B-it-GGUF', tier: '26B MoE', estGb: 16.5, noteKey: 'rec_note_moe32' },
       { id: 'unsloth/Qwen4-35B-A3B-GGUF', tier: '35B MoE', estGb: 21.0, noteKey: 'rec_note_moe32' },
       { id: 'unsloth/Qwen3.8-27B-GGUF', tier: '27B', estGb: 16.5, noteKey: 'rec_note_16gb' },
-      { id: 'unsloth/gemma-4-E2B-it-GGUF', tier: '2B', estGb: 3.1, noteKey: 'rec_note_light' }
+      { id: 'unsloth/gemma-4-E2B-it-GGUF', tier: '2B', estGb: 3.1, noteKey: 'rec_note_light' },
+      { id: 'LiquidAI/LFM3-1.7B-GGUF', tier: '1.7B', estGb: 1.1, noteKey: 'rec_note_light' }
     ];
 
     let currentModels = [];
